@@ -1,0 +1,54 @@
+import { FORM_ENDPOINTS } from "@/lib/forms";
+import {
+  ArtworkField,
+  ContactFields,
+  Field,
+  FormMeta,
+  NameFields,
+  SelectField,
+  SubmitButton,
+  TextAreaField,
+} from "./fields";
+
+export default function QuoteForm() {
+  return (
+    <form
+      className="space-y-5"
+      action={FORM_ENDPOINTS.quote}
+      method="POST"
+      encType="multipart/form-data"
+    >
+      <FormMeta formName="Quote Request" subject="New Quote Request — Big Green T's" />
+      <NameFields />
+      <ContactFields />
+      <Field id="organization" name="Organization" label="School, team, or business" />
+      <div className="grid sm:grid-cols-2 gap-5">
+        <SelectField
+          id="service"
+          name="Service"
+          label="Service"
+          options={["Screen Printing", "Embroidery", "Both", "Not Sure Yet"]}
+          required
+        />
+        <Field
+          id="quantity"
+          name="Quantity"
+          label="Approximate quantity"
+          type="number"
+          min="1"
+          required
+        />
+      </div>
+      <Field id="needed-by" name="Needed By" label="Date you need it by" type="date" />
+      <TextAreaField
+        id="details"
+        name="Project Details"
+        label="Project details"
+        required
+        placeholder="Garment type, colors, print locations, sizes..."
+      />
+      <ArtworkField />
+      <SubmitButton label="Request a Quote" />
+    </form>
+  );
+}

@@ -10,7 +10,6 @@ const navLinks = [
   { href: "/store", label: "Store" },
   { href: "/richmond-va", label: "Richmond, VA" },
   { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -42,7 +41,7 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
-          <Link href="/contact" className="btn-primary text-sm py-2 px-4">
+          <Link href="/quote-request" className="btn-primary text-sm py-2 px-4">
             Request a Quote
           </Link>
         </nav>
@@ -99,7 +98,7 @@ export default function Header() {
             </Link>
           ))}
           <Link
-            href="/contact"
+            href="/quote-request"
             className="btn-primary text-center"
             onClick={() => setMenuOpen(false)}
           >

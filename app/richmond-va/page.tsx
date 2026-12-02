@@ -38,7 +38,7 @@ export default function RichmondVAPage() {
             feels made for them.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/contact" className="btn-primary">
+            <Link href="/events/contact" className="btn-primary">
               Book an Event
             </Link>
             <Link href="/event-merch" className="btn-outline">
@@ -265,7 +265,7 @@ export default function RichmondVAPage() {
             event. Reach out early — the more lead time, the better.
           </p>
           <Link
-            href="/contact"
+            href="/events/contact"
             className="inline-block bg-white text-[#00693e] font-semibold px-8 py-3 rounded hover:bg-gray-100 transition-colors"
           >
             Get in Touch

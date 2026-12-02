@@ -44,7 +44,7 @@ export default function EventMerchPage() {
               live — names, numbers, and more — so every attendee leaves with
               something that feels made for them.
             </p>
-            <Link href="/contact" className="btn-primary">
+            <Link href="/events/contact" className="btn-primary">
               Book Your Event
             </Link>
           </div>
@@ -253,7 +253,7 @@ export default function EventMerchPage() {
           <p className="text-gray-600 mb-8 max-w-sm mx-auto text-lg">
             Let&apos;s bring a better apparel experience to your next event.
           </p>
-          <Link href="/contact" className="btn-primary">
+          <Link href="/events/contact" className="btn-primary">
             Get in Touch
           </Link>
         </div>

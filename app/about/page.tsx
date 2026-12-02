@@ -144,7 +144,7 @@ export default function AboutPage() {
               every request the same way — with care and a straight answer.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/contact" className="btn-primary">
+              <Link href="/quote-request" className="btn-primary">
                 Request a Quote
               </Link>
               <Link href="/services" className="btn-outline">

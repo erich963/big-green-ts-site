@@ -3,6 +3,7 @@
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Suspense } from "react";
+import { FORM_ENDPOINTS } from "@/lib/forms";
 
 function OrderForm() {
   const params = useSearchParams();
@@ -32,7 +33,7 @@ function OrderForm() {
       )}
 
       <form
-        action="https://formspree.io/f/mpqoqqvl"
+        action={FORM_ENDPOINTS.order}
         method="POST"
         className="space-y-5"
       >

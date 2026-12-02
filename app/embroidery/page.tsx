@@ -165,7 +165,7 @@ export default function EmbroideryPage() {
             we&apos;ll take it from there.
           </p>
           <Link
-            href="/contact"
+            href="/quote-request"
             className="inline-block bg-white text-[#00693e] font-semibold px-8 py-3 rounded hover:bg-gray-100 transition-colors"
           >
             Request a Quote

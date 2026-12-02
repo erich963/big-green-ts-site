@@ -34,10 +34,10 @@ export default function Home() {
               work, and sensible pricing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/contact" className="btn-primary text-center">
+              <Link href="/quote-request" className="btn-primary text-center">
                 Request a Quote
               </Link>
-              <Link href="/event-merch" className="btn-outline text-center">
+              <Link href="/events/contact" className="btn-outline text-center">
                 Book an Event
               </Link>
             </div>
@@ -102,7 +102,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Link href="/contact" className="btn-primary text-sm">
+              <Link href="/quote-request" className="btn-primary text-sm">
                 Get a Quote
               </Link>
             </div>
@@ -223,10 +223,10 @@ export default function Home() {
             runaround — just straightforward answers.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/contact" className="btn-primary">
+            <Link href="/quote-request" className="btn-primary">
               Request a Quote
             </Link>
-            <Link href="/event-merch" className="btn-outline">
+            <Link href="/events/contact" className="btn-outline">
               Book an Event
             </Link>
           </div>

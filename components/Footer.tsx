@@ -71,7 +71,7 @@ export default function Footer() {
               </li>
             </ul>
             <div className="mt-4">
-              <Link href="/contact" className="btn-primary text-sm py-2 px-4">
+              <Link href="/quote-request" className="btn-primary text-sm py-2 px-4">
                 Request a Quote
               </Link>
             </div>
