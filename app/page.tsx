@@ -158,7 +158,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Events — full-width feature card */}
+          {/* Events - full-width feature card */}
           <div className="border border-[#00693e] rounded-lg p-5 md:p-8 bg-[#f4fbf7]">
             <div className="inline-block bg-[#00693e] text-white text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded mb-4">
               On-Site Events
@@ -168,7 +168,7 @@ export default function Home() {
             </h3>
             <p className="text-gray-600 leading-relaxed mb-6 max-w-2xl">
               We pre-print your event apparel and bring a professional setup to
-              personalize names and numbers live — giving attendees something
+              personalize names and numbers live - giving attendees something
               unique and adding a professional touch to your event.
             </p>
             <Link href="/event-merch" className="btn-primary text-sm">
@@ -211,7 +211,7 @@ export default function Home() {
               {
                 step: "1",
                 heading: "Tell Us What You Need",
-                body: "Send us your idea — apparel type, quantity, and design. We'll ask the right questions.",
+                body: "Send us your idea - apparel type, quantity, and design. We'll ask the right questions.",
               },
               {
                 step: "2",
@@ -247,7 +247,7 @@ export default function Home() {
           </h2>
           <p className="text-gray-600 mb-8 max-w-md mx-auto">
             Reach out and we&apos;ll get back to you quickly. No pressure, no
-            runaround — just straightforward answers.
+            runaround - just straightforward answers.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/quote-request" className="btn-primary">
@@ -278,7 +278,7 @@ export default function Home() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Big Green T's — 85 Mechanic Street, Lebanon, NH"
+              title="Big Green T's - 85 Mechanic Street, Lebanon, NH"
             />
           </div>
         </div>

@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "On-Site Event Apparel & Live Customization | Big Green T's",
   description:
-    "We show up to your tournament, race, or community event with pre-printed apparel and customize it live — names, numbers, and more. Serving the Upper Valley and beyond since 1987.",
+    "We show up to your tournament, race, or community event with pre-printed apparel and customize it live - names, numbers, and more. Serving the Upper Valley and beyond since 1987.",
 };
 
 const eventLogos = [
@@ -62,7 +62,7 @@ export default function EventMerchPage() {
             </h1>
             <p className="text-lg text-gray-600 leading-relaxed mb-8">
               We show up to your event with pre-printed gear and customize it
-              live — names, numbers, and more — so every attendee leaves with
+              live - names, numbers, and more - so every attendee leaves with
               something that feels made for them.
             </p>
             <Link href="/events/contact" className="btn-primary">
@@ -101,7 +101,7 @@ export default function EventMerchPage() {
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-10">
               Instead of generic merch, we offer pre-printed apparel and
-              customize names and numbers on-site — creating something attendees
+              customize names and numbers on-site - creating something attendees
               actually care about and want to wear.
             </p>
 
@@ -117,7 +117,7 @@ export default function EventMerchPage() {
               <ul className="space-y-3">
                 {[
                   "Pre-printed shirts, hoodies, and apparel ready to sell",
-                  "On-site customization — names, numbers, and more",
+                  "On-site customization - names, numbers, and more",
                   "Fast turnaround so attendees don't miss the moment",
                   "Clean, professional setup that fits seamlessly into your event",
                 ].map((item) => (
@@ -155,14 +155,14 @@ export default function EventMerchPage() {
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
                 Beyond the event shirt, we bring additional merchandise curated
-                for your crowd — sport-specific designs, regional prints, and
+                for your crowd - sport-specific designs, regional prints, and
                 themed apparel that fits the vibe of your event.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
               <h3 className="font-bold text-gray-900 mb-3">Heat Press Station</h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                We run a live heat press for on-site personalization — names,
+                We run a live heat press for on-site personalization - names,
                 numbers, and custom transfers applied directly to garments while
                 attendees wait. Kids especially love it.
               </p>
@@ -185,12 +185,12 @@ export default function EventMerchPage() {
               {
                 step: "1",
                 heading: "We Prepare",
-                body: "We design and print event-specific apparel ahead of time — sized, sorted, and ready for your event day.",
+                body: "We design and print event-specific apparel ahead of time - sized, sorted, and ready for your event day.",
               },
               {
                 step: "2",
                 heading: "We Show Up Ready",
-                body: "We arrive with inventory, equipment, and a full vendor setup — everything in place before your first attendee walks in.",
+                body: "We arrive with inventory, equipment, and a full vendor setup - everything in place before your first attendee walks in.",
               },
               {
                 step: "3",
@@ -206,7 +206,7 @@ export default function EventMerchPage() {
                   {step}
                 </div>
                 <h3 className="text-white font-bold text-lg mb-2">
-                  Step {step} — {heading}
+                  Step {step} - {heading}
                 </h3>
                 <p className="text-green-100 text-sm leading-relaxed">{body}</p>
               </div>
@@ -244,18 +244,18 @@ export default function EventMerchPage() {
               Why Organizers Choose Us
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed mb-5">
-              Event merchandise should feel like part of the experience — not an
+              Event merchandise should feel like part of the experience - not an
               afterthought.
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-6">
               We help elevate your event by offering something interactive,
               memorable, and genuinely valuable to attendees. When people can
               personalize what they&apos;re taking home, it becomes more than
-              just a shirt — it becomes part of the event itself.
+              just a shirt - it becomes part of the event itself.
             </p>
             <p className="text-gray-600 leading-relaxed">
               Depending on the arrangement, a portion of proceeds can go back to
-              your organization. We&apos;re flexible — vendor fee, revenue share,
+              your organization. We&apos;re flexible - vendor fee, revenue share,
               or a donation model all work.
             </p>
           </div>
@@ -308,7 +308,7 @@ export default function EventMerchPage() {
           <div className="flex justify-center">
             <Image
               src="/official-vendor-events.png"
-              alt="Official Vendor — USA Gymnastics, AAU"
+              alt="Official Vendor - USA Gymnastics, AAU"
               width={1200}
               height={300}
               className="w-full max-w-2xl h-auto object-contain"

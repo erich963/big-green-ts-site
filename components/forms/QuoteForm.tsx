@@ -12,7 +12,7 @@ import {
 export default function QuoteForm() {
   return (
     <form className="space-y-5" action={FORM_ENDPOINTS.quote} method="POST">
-      <FormMeta formName="Quote Request" subject="New Quote Request — Big Green T's" />
+      <FormMeta formName="Quote Request" subject="New Quote Request - Big Green T's" />
       <NameFields />
       <ContactFields />
       <Field id="organization" name="Organization" label="School, team, or business" />

@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "On-Site Event Apparel & Live Personalization | Richmond, VA | Big Green T's",
   description:
-    "Richmond-based event apparel vendor. We bring pre-printed shirts and a live heat press to tournaments, races, gymnastics meets, and community events in and around Richmond, VA. On-site personalization — names and numbers added on the spot.",
+    "Richmond-based event apparel vendor. We bring pre-printed shirts and a live heat press to tournaments, races, gymnastics meets, and community events in and around Richmond, VA. On-site personalization - names and numbers added on the spot.",
 };
 
 const richmondEvents = [
@@ -32,7 +32,7 @@ export default function RichmondVAPage() {
             On-Site Event Apparel &amp; Live Personalization in Richmond, VA
           </h1>
           <p className="text-lg text-gray-600 max-w-xl leading-relaxed mb-8">
-            We&apos;re based in Richmond and go directly to your event — with
+            We&apos;re based in Richmond and go directly to your event - with
             pre-printed apparel, a full vendor setup, and a live heat press for
             on-site personalization. Your attendees leave with something that
             feels made for them.
@@ -72,7 +72,7 @@ export default function RichmondVAPage() {
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-10">
               Instead of generic merch, we offer pre-printed apparel and
-              customize names and numbers on-site — creating something attendees
+              customize names and numbers on-site - creating something attendees
               actually care about and want to wear.
             </p>
 
@@ -87,7 +87,7 @@ export default function RichmondVAPage() {
               <ul className="space-y-3">
                 {[
                   "Pre-printed shirts, hoodies, and apparel ready to sell",
-                  "On-site customization — names, numbers, and more",
+                  "On-site customization - names, numbers, and more",
                   "Fast turnaround so attendees don't miss the moment",
                   "Clean, professional setup that fits seamlessly into your event",
                 ].map((item) => (
@@ -123,14 +123,14 @@ export default function RichmondVAPage() {
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
                 Beyond the event shirt, we bring additional merchandise curated
-                for your crowd — sport-specific designs and themed apparel that
+                for your crowd - sport-specific designs and themed apparel that
                 fits the vibe of your event.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
               <h3 className="font-bold text-gray-900 mb-3">Heat Press Station</h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                Live heat press for on-site personalization — names, numbers,
+                Live heat press for on-site personalization - names, numbers,
                 and custom transfers applied while attendees wait. A standout
                 element at any Richmond event.
               </p>
@@ -153,17 +153,17 @@ export default function RichmondVAPage() {
               {
                 step: "1",
                 heading: "We Prepare",
-                body: "We design and print event-specific apparel ahead of time — sized, sorted, and ready for your event day in Richmond.",
+                body: "We design and print event-specific apparel ahead of time - sized, sorted, and ready for your event day in Richmond.",
               },
               {
                 step: "2",
                 heading: "We Show Up Ready",
-                body: "We arrive at your venue with inventory, equipment, and a full vendor setup — everything in place before your first attendee walks in.",
+                body: "We arrive at your venue with inventory, equipment, and a full vendor setup - everything in place before your first attendee walks in.",
               },
               {
                 step: "3",
                 heading: "We Customize On-Site",
-                body: "Attendees choose their gear and personalize it on the spot. Names, numbers, and more — fast, clean, and something they'll keep.",
+                body: "Attendees choose their gear and personalize it on the spot. Names, numbers, and more - fast, clean, and something they'll keep.",
               },
             ].map(({ step, heading, body }) => (
               <div
@@ -174,7 +174,7 @@ export default function RichmondVAPage() {
                   {step}
                 </div>
                 <h3 className="text-white font-bold text-lg mb-2">
-                  Step {step} — {heading}
+                  Step {step} - {heading}
                 </h3>
                 <p className="text-green-100 text-sm leading-relaxed">{body}</p>
               </div>
@@ -214,18 +214,18 @@ export default function RichmondVAPage() {
               Why Richmond Organizers Choose Us
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed mb-5">
-              Event merchandise should feel like part of the experience — not an
+              Event merchandise should feel like part of the experience - not an
               afterthought.
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-6">
               We help elevate Richmond events by offering something interactive,
               memorable, and genuinely valuable to attendees. When people can
               personalize what they&apos;re taking home, it becomes more than
-              just a shirt — it becomes part of the event itself.
+              just a shirt - it becomes part of the event itself.
             </p>
             <p className="text-gray-600 leading-relaxed">
               Depending on the arrangement, a portion of proceeds can go back to
-              your organization. We&apos;re flexible — vendor fee, revenue share,
+              your organization. We&apos;re flexible - vendor fee, revenue share,
               or a donation model all work.
             </p>
           </div>
@@ -273,7 +273,7 @@ export default function RichmondVAPage() {
           </h2>
           <p className="text-green-100 mb-8 max-w-md mx-auto text-lg">
             Let&apos;s bring a better apparel experience to your next Richmond
-            event. Reach out early — the more lead time, the better.
+            event. Reach out early - the more lead time, the better.
           </p>
           <Link
             href="/events/contact"
@@ -293,7 +293,7 @@ export default function RichmondVAPage() {
           <div className="flex justify-center">
             <Image
               src="/official-vendor-richmond.png"
-              alt="Official Vendor — USA Gymnastics, Richmond Parks & Recreation, AAU"
+              alt="Official Vendor - USA Gymnastics, Richmond Parks & Recreation, AAU"
               width={1200}
               height={300}
               className="w-full max-w-3xl h-auto object-contain"
@@ -317,7 +317,7 @@ export default function RichmondVAPage() {
               <h3 className="font-bold text-gray-900 mb-2">Screen Printing</h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
                 Custom screen-printed apparel for Richmond businesses, teams,
-                schools, and organizations — 1–6 color printing on t-shirts,
+                schools, and organizations - 1–6 color printing on t-shirts,
                 hoodies, and more.
               </p>
               <Link href="/services" className="text-[#00693e] font-semibold text-sm hover:underline">
@@ -328,7 +328,7 @@ export default function RichmondVAPage() {
               <h3 className="font-bold text-gray-900 mb-2">Embroidery</h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
                 Embroidered polos, hats, and jackets for Richmond businesses
-                and teams — clean, durable, and professional.
+                and teams - clean, durable, and professional.
               </p>
               <Link href="/services" className="text-[#00693e] font-semibold text-sm hover:underline">
                 View embroidery &rarr;

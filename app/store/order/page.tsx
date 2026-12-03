@@ -51,7 +51,7 @@ function OrderForm() {
         <input type="hidden" name="Item" value={item} />
         <input type="hidden" name="Source" value={source} />
         <input type="hidden" name="Price" value={price ? `$${price}` : ""} />
-        <input type="hidden" name="_subject" value={`New Store Order — ${item}`} />
+        <input type="hidden" name="_subject" value={`New Store Order - ${item}`} />
 
         <div className="grid sm:grid-cols-2 gap-5">
           <div>

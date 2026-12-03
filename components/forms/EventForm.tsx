@@ -11,7 +11,7 @@ import {
 export default function EventForm() {
   return (
     <form className="space-y-5" action={FORM_ENDPOINTS.event} method="POST">
-      <FormMeta formName="Event Inquiry" subject="New Event Inquiry — Big Green T's" />
+      <FormMeta formName="Event Inquiry" subject="New Event Inquiry - Big Green T's" />
       <NameFields />
       <ContactFields />
       <Field

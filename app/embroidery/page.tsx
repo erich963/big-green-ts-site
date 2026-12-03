@@ -20,7 +20,7 @@ export default function EmbroideryPage() {
             Embroidery
           </h1>
           <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
-            A polished, professional finish that holds up — for businesses,
+            A polished, professional finish that holds up - for businesses,
             teams, and anyone who wants their brand to look sharp.
           </p>
         </div>
@@ -31,15 +31,15 @@ export default function EmbroideryPage() {
         <div className="container-content">
           <div className="max-w-3xl">
             <p className="text-gray-600 text-lg leading-relaxed mb-6">
-              When you need a polished, professional finish — think uniforms,
-              corporate gear, or branded giveaways — embroidery is the right
+              When you need a polished, professional finish - think uniforms,
+              corporate gear, or branded giveaways - embroidery is the right
               choice. The stitching holds up wash after wash and looks sharp on
               any garment.
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-10">
               Embroidery elevates how your brand looks. Whether it&apos;s a
               company logo on a polo, a team name on a hat, or staff jackets for
-              a business — the result is clean, durable, and professional every
+              a business - the result is clean, durable, and professional every
               time.
             </p>
 
@@ -104,7 +104,7 @@ export default function EmbroideryPage() {
           </h2>
           <p className="text-gray-600 mb-8 max-w-2xl">
             Not sure what style or garment you&apos;re looking for? Browse our
-            two primary suppliers below — then reach out and we&apos;ll help
+            two primary suppliers below - then reach out and we&apos;ll help
             you pick the right product for your order.
           </p>
           <div className="grid sm:grid-cols-2 gap-6 max-w-2xl">
@@ -121,7 +121,7 @@ export default function EmbroideryPage() {
                 S&amp;S Activewear
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                A huge selection of blank apparel — polos, hats, jackets, and
+                A huge selection of blank apparel - polos, hats, jackets, and
                 more from top brands like Gildan, Next Level, and Port
                 &amp; Company.
               </p>
@@ -143,7 +143,7 @@ export default function EmbroideryPage() {
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
                 Premium wholesale apparel including Port Authority, Sport-Tek,
-                and District — great for corporate polos, staff jackets, and
+                and District - great for corporate polos, staff jackets, and
                 branded headwear.
               </p>
               <span className="text-[#00693e] font-semibold text-sm">

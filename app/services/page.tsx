@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Services | Big Green T's",
   description:
-    "Custom screen printing and embroidery in Lebanon, NH. Serving the Upper Valley — New Hampshire and Vermont — since 1987.",
+    "Custom screen printing and embroidery in Lebanon, NH. Serving the Upper Valley - New Hampshire and Vermont - since 1987.",
 };
 
 export default function ServicesPage() {
@@ -20,7 +20,7 @@ export default function ServicesPage() {
             Services
           </h1>
           <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
-            We keep it straightforward. Three core services, done well — for
+            We keep it straightforward. Three core services, done well - for
             every kind of group, organization, and business across the Upper
             Valley and beyond.
           </p>
@@ -91,7 +91,7 @@ export default function ServicesPage() {
               <p className="text-gray-600 text-sm">
                 We print up to{" "}
                 <strong className="text-gray-900">6 colors</strong> per design.
-                Minimum order quantities vary — contact us for details based on
+                Minimum order quantities vary - contact us for details based on
                 your project. We work with your artwork files or can help with
                 design preparation.
               </p>
@@ -112,8 +112,8 @@ export default function ServicesPage() {
               Embroidery
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed mb-8">
-              When you need a polished, professional finish — think uniforms,
-              corporate gear, or branded giveaways — embroidery is the right
+              When you need a polished, professional finish - think uniforms,
+              corporate gear, or branded giveaways - embroidery is the right
               choice. The stitching holds up wash after wash and looks sharp on
               any garment.
             </p>
@@ -179,7 +179,7 @@ export default function ServicesPage() {
             <p className="text-gray-600 text-lg leading-relaxed mb-8">
               Beyond print-and-ship orders, we offer a full on-site event
               merchandising service. We pre-print your apparel in advance and
-              show up to your event as a vendor — stocked, set up, and ready to
+              show up to your event as a vendor - stocked, set up, and ready to
               personalize shirts for attendees on the spot, including adding
               names and numbers for kids.
             </p>
