@@ -6,6 +6,15 @@ export const GTM_ID = "GTM-TVZ3P5C3";
 export const CONSENT_STORAGE_KEY = "bgt-consent";
 export const CONSENT_OPEN_EVENT = "bgt:open-cookie-settings";
 
+/** Cookie set by middleware.ts with the visitor's "COUNTRY-STATE", e.g. "US-NH". */
+export const REGION_COOKIE = "bgt-region";
+
+/**
+ * Regions where no banner is shown: analytics and ads are on by default, and
+ * visitors can still opt out with Cookie Settings or Global Privacy Control.
+ */
+export const NO_BANNER_REGIONS = ["US-NH"];
+
 /** A visitor's saved cookie preferences. */
 export type ConsentPrefs = { analytics: boolean; ads: boolean };
 
@@ -22,6 +31,8 @@ export const consentSignals = (prefs: ConsentPrefs) => ({
 /**
  * Runs before GTM loads. Every signal defaults to "denied", so nothing is
  * tracked until the visitor accepts; a saved choice is restored on later visits.
+ * In NO_BANNER_REGIONS, visitors with no saved choice and no GPC signal are
+ * treated as accepted.
  */
 export const consentDefaultScript = `
 window.dataLayer = window.dataLayer || [];
@@ -33,6 +44,10 @@ gtag('consent', 'default', ${JSON.stringify({
 gtag('set', 'ads_data_redaction', true);
 try {
   var p = JSON.parse(localStorage.getItem('${CONSENT_STORAGE_KEY}') || 'null');
+  if (!p && !navigator.globalPrivacyControl) {
+    var m = document.cookie.match(/(?:^|; )${REGION_COOKIE}=([^;]*)/);
+    if (m && ${JSON.stringify(NO_BANNER_REGIONS)}.indexOf(m[1]) > -1) p = { analytics: true, ads: true };
+  }
   if (p) {
     var a = p.ads ? 'granted' : 'denied';
     gtag('consent', 'update', {

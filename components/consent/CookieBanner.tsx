@@ -5,6 +5,8 @@ import { useEffect, useState } from "react";
 import {
   CONSENT_OPEN_EVENT,
   CONSENT_STORAGE_KEY,
+  NO_BANNER_REGIONS,
+  REGION_COOKIE,
   consentSignals,
   type ConsentPrefs,
 } from "@/lib/analytics";
@@ -26,6 +28,11 @@ function readPrefs(): ConsentPrefs | null {
   } catch {
     return null;
   }
+}
+
+function inNoBannerRegion(): boolean {
+  const m = document.cookie.match(new RegExp(`(?:^|; )${REGION_COOKIE}=([^;]*)`));
+  return !!m && NO_BANNER_REGIONS.includes(m[1]);
 }
 
 function savePrefs(prefs: ConsentPrefs) {
@@ -101,7 +108,7 @@ export default function CookieBanner() {
       const gpc = (navigator as Navigator & { globalPrivacyControl?: boolean })
         .globalPrivacyControl;
       if (gpc) savePrefs(ALL_OFF);
-      else setView("banner");
+      else if (!inNoBannerRegion()) setView("banner");
     }
     const openPrefs = () => {
       setDraft(readPrefs() ?? ALL_ON);
@@ -127,8 +134,8 @@ export default function CookieBanner() {
       >
         <div className="container-content py-4 flex flex-col md:flex-row md:items-center gap-4">
           <p className="text-sm text-gray-700 leading-relaxed flex-1">
-            We use cookies to understand how our site is used and to measure our
-            ads.{" "}
+            We use cookies to understand how visitors use our website and
+            improve it.{" "}
             <Link href="/privacy" className="text-[#00693e] font-medium underline">
               Privacy Policy
             </Link>
@@ -146,17 +153,17 @@ export default function CookieBanner() {
             </button>
             <button
               type="button"
-              onClick={() => finish(ALL_OFF)}
-              className="border-2 border-[#00693e] text-[#00693e] font-semibold text-sm px-5 py-2 rounded hover:bg-[#e8f5ee] transition-colors"
+              onClick={() => finish(ALL_ON)}
+              className="border border-[#00693e] bg-[#00693e] text-white font-semibold text-sm px-5 py-2 rounded hover:bg-[#004d2d] transition-colors"
             >
-              Decline
+              Accept
             </button>
             <button
               type="button"
-              onClick={() => finish(ALL_ON)}
-              className="border-2 border-[#00693e] bg-[#00693e] text-white font-semibold text-sm px-5 py-2 rounded hover:bg-[#004d2d] transition-colors"
+              onClick={() => finish(ALL_OFF)}
+              className="border border-[#00693e] text-[#00693e] font-semibold text-sm px-5 py-2 rounded hover:bg-[#e8f5ee] transition-colors"
             >
-              Accept
+              Decline
             </button>
           </div>
         </div>
