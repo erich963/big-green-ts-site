@@ -56,14 +56,19 @@ export default function Home() {
 
       {/* ── TRUST STRIP ── */}
       <section className="bg-[#00693e] py-5 md:py-7">
-        <div className="max-w-7xl mx-auto px-6">
-          <ul className="flex flex-wrap justify-center items-center gap-x-4 lg:gap-x-5 gap-y-1 text-white text-sm md:text-base lg:text-lg xl:text-xl font-medium tracking-wide">
-            {audiences.map((label, i) => (
-              <li key={label} className="flex items-center gap-x-4 lg:gap-x-5">
-                {i > 0 && <span aria-hidden="true" className="hidden lg:inline opacity-80">·</span>}
-                {label}
-              </li>
-            ))}
+        {/* Same width as the header bar, so the line spans logo to button. */}
+        <div className="max-w-6xl mx-auto px-6">
+          <ul className="flex flex-wrap justify-center lg:justify-between items-center gap-x-4 gap-y-1 text-white text-sm md:text-base lg:text-lg xl:text-xl font-medium tracking-wide">
+            {audiences.flatMap((label, i) => [
+              ...(i > 0
+                ? [
+                    <li key={`dot-${i}`} aria-hidden="true" className="hidden lg:block opacity-80">
+                      ·
+                    </li>,
+                  ]
+                : []),
+              <li key={label}>{label}</li>,
+            ])}
           </ul>
         </div>
       </section>
