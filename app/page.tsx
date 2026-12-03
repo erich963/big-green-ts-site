@@ -14,6 +14,15 @@ const trustLogos = [
   { src: "/burnham-logo.png", alt: "Burnham Boatslings" },
 ];
 
+const audiences = [
+  "Businesses",
+  "Organizations",
+  "Schools",
+  "Sport Teams",
+  "Rec Departments",
+  "Community Events",
+];
+
 export default function Home() {
   return (
     <>
@@ -46,13 +55,16 @@ export default function Home() {
       </section>
 
       {/* ── TRUST STRIP ── */}
-      <section className="bg-[#00693e] py-5">
-        <div className="container-content">
-          <p className="text-white text-center text-sm md:text-base font-medium tracking-wide">
-            Businesses &nbsp;·&nbsp; Organizations &nbsp;·&nbsp; Schools
-            &nbsp;·&nbsp; Sport Teams &nbsp;·&nbsp; Rec Departments
-            &nbsp;·&nbsp; Community Events
-          </p>
+      <section className="bg-[#00693e] py-5 md:py-7">
+        <div className="max-w-7xl mx-auto px-6">
+          <ul className="flex flex-wrap justify-center items-center gap-x-4 lg:gap-x-5 gap-y-1 text-white text-sm md:text-base lg:text-lg xl:text-xl font-medium tracking-wide">
+            {audiences.map((label, i) => (
+              <li key={label} className="flex items-center gap-x-4 lg:gap-x-5">
+                {i > 0 && <span aria-hidden="true" className="hidden lg:inline opacity-80">·</span>}
+                {label}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
