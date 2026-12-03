@@ -34,15 +34,15 @@ export default function StorePage() {
       {/* ── HOW IT WORKS STRIP ── */}
       <div className="bg-gray-50 border-b border-gray-200 py-4">
         <div className="container-content">
-          <div className="flex flex-col sm:flex-row gap-4 sm:gap-10 text-sm text-gray-600">
-            <span className="flex items-center gap-2">
-              <span className="text-[#00693e] font-bold">1.</span> Browse and select your item + size
+          <div className="flex flex-col items-center sm:flex-row gap-4 sm:gap-10 text-sm text-gray-600">
+            <span>
+              <span className="text-[#00693e] font-bold mr-2">1.</span>Browse and select your item + size
             </span>
-            <span className="flex items-center gap-2">
-              <span className="text-[#00693e] font-bold">2.</span> Submit your order request
+            <span>
+              <span className="text-[#00693e] font-bold mr-2">2.</span>Submit your order request
             </span>
-            <span className="flex items-center gap-2">
-              <span className="text-[#00693e] font-bold">3.</span> We confirm and process payment over the phone
+            <span>
+              <span className="text-[#00693e] font-bold mr-2">3.</span>We confirm and process payment over the phone
             </span>
           </div>
         </div>

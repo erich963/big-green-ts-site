@@ -52,3 +52,29 @@
     @apply max-w-5xl lg:max-w-6xl 2xl:max-w-7xl mx-auto px-6 lg:px-8;
   }
 }
+
+/* Phones: center page content and footer. Forms stay left-aligned for readability, and
+   bullet lists stay left-aligned but sit centered as a block. */
+@media (max-width: 767px) {
+  main {
+    text-align: center;
+  }
+  main form,
+  main ul,
+  main ol {
+    text-align: left;
+  }
+  main ul:not(.grid):not(.flex) {
+    display: inline-block;
+  }
+  main .flex-wrap {
+    justify-content: center;
+  }
+  footer {
+    text-align: center;
+  }
+  footer .flex {
+    justify-content: center;
+    align-items: center;
+  }
+}

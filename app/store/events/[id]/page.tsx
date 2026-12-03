@@ -35,8 +35,8 @@ export default function EventStorePage({ params }: { params: { id: string } }) {
           >
             &larr; Back to Store
           </Link>
-          <div className="flex items-start gap-4 flex-wrap mt-3">
-            <div className="flex-1">
+          <div className="flex flex-col md:flex-row items-center md:items-start gap-4 mt-3">
+            <div className="md:flex-1">
               <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-2">
                 {event.sport}
               </p>

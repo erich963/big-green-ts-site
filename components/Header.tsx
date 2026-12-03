@@ -21,11 +21,11 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center shrink-0">
           <Image
-            src="/logo.png"
+            src="/logo-header.png"
             alt="Big Green T's"
-            width={240}
-            height={80}
-            className="h-10 md:h-16 w-auto"
+            width={674}
+            height={276}
+            className="h-11 md:h-14 w-auto"
             priority
           />
         </Link>

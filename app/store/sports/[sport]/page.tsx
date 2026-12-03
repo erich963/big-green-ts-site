@@ -32,7 +32,7 @@ export default function SportStorePage({ params }: { params: { sport: string } }
           >
             &larr; Back to Store
           </Link>
-          <div className="mt-3 flex items-center gap-4">
+          <div className="mt-3 flex flex-col md:flex-row items-center gap-4">
             <span className="text-5xl">{sport.emoji}</span>
             <div>
               <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-1">
