@@ -5,6 +5,8 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { FORM_ENDPOINTS } from "@/lib/forms";
 
+const ALL_SIZES = ["YS", "YM", "YL", "S", "M", "L", "XL", "2XL", "3XL"];
+
 function OrderForm() {
   const params = useSearchParams();
   const item = params.get("item") || "";
@@ -13,6 +15,14 @@ function OrderForm() {
   const price = params.get("price") || "";
 
   const source = event || sport || "Store";
+
+  // Only offer the sizes this product is stocked in (falls back to all sizes).
+  const productSizes = (params.get("sizes") || "")
+    .split(",")
+    .filter((s) => ALL_SIZES.includes(s));
+  const sizeOptions = productSizes.length ? productSizes : ALL_SIZES;
+  const requestedSize = params.get("size") || "";
+  const preselectedSize = sizeOptions.includes(requestedSize) ? requestedSize : "";
 
   return (
     <div className="max-w-xl mx-auto">
@@ -77,7 +87,7 @@ function OrderForm() {
           <input
             type="email"
             id="email"
-            name="Email"
+            name="email"
             required
             className="w-full border border-gray-300 rounded px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#00693e] focus:border-transparent"
           />
@@ -108,10 +118,11 @@ function OrderForm() {
               id="size"
               name="Size"
               required
+              defaultValue={preselectedSize}
               className="w-full border border-gray-300 rounded px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#00693e] focus:border-transparent bg-white"
             >
               <option value="">Select size</option>
-              {["YS", "YM", "YL", "S", "M", "L", "XL", "2XL", "3XL"].map((s) => (
+              {sizeOptions.map((s) => (
                 <option key={s} value={s}>{s}</option>
               ))}
             </select>

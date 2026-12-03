@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ProductCard from "@/components/store/ProductCard";
 import { notFound } from "next/navigation";
 import { events, isEventFeatured, daysRemaining } from "@/data/store";
 
@@ -69,50 +70,12 @@ export default function EventStorePage({ params }: { params: { id: string } }) {
         <div className="container-content">
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {event.products.map((product) => (
-              <div
+              <ProductCard
                 key={product.id}
-                className="border border-gray-200 rounded-xl overflow-hidden"
-              >
-                {/* Placeholder image */}
-                <div className="h-56 bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center">
-                  <div className="text-center px-4">
-                    <p className="text-5xl mb-2">👕</p>
-                    <p className="text-gray-400 text-xs">Photo coming soon</p>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <h3 className="font-bold text-gray-900 text-lg mb-1">
-                    {product.name}
-                  </h3>
-                  <p className="text-gray-500 text-sm mb-3">
-                    {product.description}
-                  </p>
-                  <p className="text-[#00693e] font-bold text-xl mb-4">
-                    ${product.price}
-                  </p>
-                  <div className="mb-5">
-                    <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2">
-                      Available Sizes
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {product.sizes.map((size) => (
-                        <span
-                          key={size}
-                          className="border border-gray-300 text-gray-700 text-xs font-medium px-2 py-1 rounded"
-                        >
-                          {size}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                  <Link
-                    href={`/store/order?item=${encodeURIComponent(product.name)}&event=${encodeURIComponent(event.name)}&price=${product.price}`}
-                    className="block w-full bg-[#00693e] text-white text-center font-semibold py-2.5 rounded hover:bg-[#005a34] transition-colors text-sm"
-                  >
-                    Order This Item
-                  </Link>
-                </div>
-              </div>
+                product={product}
+                emoji={"👕"}
+                source={{ type: "event", name: event.name }}
+              />
             ))}
           </div>
         </div>
