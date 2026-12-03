@@ -81,8 +81,8 @@ export default function PrivacyPage() {
           <p>
             With your permission, we use cookies and similar technologies to
             understand how visitors use our site and to measure our advertising.
-            Analytics and advertising cookies are only set after you click
-            &ldquo;Accept&rdquo; in our cookie banner. This can
+            Analytics and advertising cookies are only set after you accept
+            them in our cookie banner or cookie preferences. This can
             include your browser and device type, pages viewed, how you arrived
             at our site (for example, a search or an ad), approximate location
             based on IP address, and whether you submitted a form after clicking
@@ -92,10 +92,6 @@ export default function PrivacyPage() {
           <List
             items={[
               <>
-                <strong>Google Tag Manager</strong>, which loads our analytics
-                and advertising tags.
-              </>,
-              <>
                 <strong>Google Analytics 4</strong>, which gives us aggregated
                 reports on site traffic and usage.
               </>,
@@ -103,11 +99,6 @@ export default function PrivacyPage() {
                 <strong>Google Ads</strong>, which measures whether our ads lead
                 to inquiries and may show our ads to people who have visited our
                 site (remarketing).
-              </>,
-              <>
-                <strong>Google Search Console</strong>, which reports how our
-                site appears in Google Search. It does not place cookies on your
-                device.
               </>,
             ]}
           />
@@ -171,15 +162,17 @@ export default function PrivacyPage() {
           <List
             items={[
               <>
-                <strong>Cookie banner:</strong> choose &ldquo;Accept&rdquo; or
-                &ldquo;Decline&rdquo; when you first visit. You can change your
+                <strong>Cookie preferences:</strong> when you first visit, you
+                can accept or decline cookies, or choose &ldquo;Manage
+                preferences&rdquo; to turn analytics or advertising cookies on
+                or off separately. You can change your
                 choice anytime with the &ldquo;Cookie Settings&rdquo; link at the
                 bottom of every page.
               </>,
               <>
                 <strong>Global Privacy Control:</strong> if your browser sends a
-                Global Privacy Control signal, we treat it as a decline and do
-                not set analytics or advertising cookies.
+                Global Privacy Control signal, we treat it as an opt-out and
+                do not set analytics or advertising cookies.
               </>,
               <>
                 You can also block or delete cookies in your browser settings.
