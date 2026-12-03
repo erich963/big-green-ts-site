@@ -78,9 +78,14 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 pt-6 border-t border-gray-700 text-sm text-gray-500">
-          &copy; {new Date().getFullYear()} Big Green T&apos;s. All rights
-          reserved.
+        <div className="mt-10 pt-6 border-t border-gray-700 text-sm text-gray-500 flex flex-col sm:flex-row sm:justify-between gap-2">
+          <span>
+            &copy; {new Date().getFullYear()} Big Green T&apos;s. All rights
+            reserved.
+          </span>
+          <Link href="/privacy" className="hover:text-white transition-colors">
+            Privacy Policy
+          </Link>
         </div>
       </div>
     </footer>

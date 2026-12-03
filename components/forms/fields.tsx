@@ -153,8 +153,22 @@ export function FormMeta({ formName, subject }: { formName: string; subject: str
 
 export function SubmitButton({ label }: { label: string }) {
   return (
-    <button type="submit" className="w-full btn-primary text-center">
-      {label}
-    </button>
+    <div>
+      <button type="submit" className="w-full btn-primary text-center">
+        {label}
+      </button>
+      <PrivacyNote />
+    </div>
+  );
+}
+
+export function PrivacyNote() {
+  return (
+    <p className="text-xs text-gray-400 text-center mt-3">
+      We only use your information to respond to your request.{" "}
+      <a href="/privacy" className="underline hover:text-[#00693e]">
+        Privacy Policy
+      </a>
+    </p>
   );
 }

@@ -166,7 +166,10 @@ function OrderForm() {
 
         <p className="text-xs text-gray-400 text-center">
           This is a request, not a charge. Brian will contact you to confirm
-          availability and process payment via Square.
+          availability and process payment via Square.{" "}
+          <Link href="/privacy" className="underline hover:text-[#00693e]">
+            Privacy Policy
+          </Link>
         </p>
       </form>
     </div>
