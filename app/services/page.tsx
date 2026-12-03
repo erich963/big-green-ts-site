@@ -12,7 +12,7 @@ export default function ServicesPage() {
   return (
     <>
       {/* ── PAGE HEADER ── */}
-      <section className="section bg-[#f2f7f4] border-b border-[#00693e]/10">
+      <section className="section bg-gray-50 border-b border-gray-200">
         <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] gap-10 lg:gap-14 items-center">
           <div>
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
