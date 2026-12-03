@@ -28,8 +28,8 @@ export default function Home() {
     <>
       {/* ── HERO ── */}
       <section className="section bg-white border-b border-gray-100">
-        <div className="container-content">
-          <div className="max-w-2xl">
+        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] gap-10 lg:gap-14 items-center">
+          <div>
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-4">
               Lebanon, NH &nbsp;·&nbsp; Richmond, VA
             </p>
@@ -50,6 +50,16 @@ export default function Home() {
                 Book an Event
               </Link>
             </div>
+          </div>
+          <div className="relative aspect-[4/3] lg:aspect-square overflow-hidden rounded-xl shadow-lg">
+            <Image
+              src="/shop-press.jpg"
+              alt="Screen printing press with ink-covered screens in the Big Green T's shop"
+              fill
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="object-cover"
+              priority
+            />
           </div>
         </div>
       </section>

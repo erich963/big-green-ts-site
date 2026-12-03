@@ -29,6 +29,27 @@ const perfectFor = [
   "And more",
 ];
 
+const eventPhotos = [
+  {
+    src: "/event-tent.jpg",
+    alt: "Big Green T's regatta tent with custom crew sweatpants, tees and a heat press",
+    caption: "Regattas",
+    position: "center 60%",
+  },
+  {
+    src: "/event-basketball.jpg",
+    alt: "Basketball tournament apparel table at Keene State College",
+    caption: "Basketball Tournaments",
+    position: "center 65%",
+  },
+  {
+    src: "/event-soccer.jpg",
+    alt: "Soccer tournament apparel tent with USA Soccer shirts and sweats",
+    caption: "Soccer Tournaments",
+    position: "center 60%",
+  },
+];
+
 export default function EventMerchPage() {
   return (
     <>
@@ -51,18 +72,23 @@ export default function EventMerchPage() {
         </div>
       </section>
 
-      {/* ── EVENT PHOTO ── */}
-      <div className="w-full overflow-hidden" style={{ height: "340px" }}>
-        <Image
-          src="/event-tent.jpg"
-          alt="Big Green T's on-site event apparel tent with custom sweatpants, tees and a heat press"
-          width={1600}
-          height={1200}
-          sizes="100vw"
-          quality={90}
-          className="w-full h-full object-cover object-[center_60%]"
-          priority
-        />
+      {/* ── EVENT PHOTOS ── */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-1 bg-white">
+        {eventPhotos.map((photo) => (
+          <figure key={photo.src} className="relative h-[240px] md:h-[340px] overflow-hidden">
+            <Image
+              src={photo.src}
+              alt={photo.alt}
+              fill
+              sizes="(min-width: 768px) 34vw, 100vw"
+              className="object-cover"
+              style={{ objectPosition: photo.position }}
+            />
+            <figcaption className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent px-4 pt-10 pb-3 text-white text-sm font-semibold tracking-wide">
+              {photo.caption}
+            </figcaption>
+          </figure>
+        ))}
       </div>
 
       {/* ── INTRO ── */}

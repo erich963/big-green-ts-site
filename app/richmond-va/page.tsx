@@ -56,7 +56,7 @@ export default function RichmondVAPage() {
           width={1400}
           height={933}
           sizes="100vw"
-          quality={90}
+          quality={80}
           className="w-full h-full object-cover object-center"
           priority
         />
@@ -208,8 +208,8 @@ export default function RichmondVAPage() {
 
       {/* ── WHY IT WORKS ── */}
       <section className="section bg-gray-50 border-y border-gray-200">
-        <div className="container-content">
-          <div className="max-w-2xl">
+        <div className="container-content grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+          <div>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
               Why Richmond Organizers Choose Us
             </h2>
@@ -228,6 +228,15 @@ export default function RichmondVAPage() {
               your organization. We&apos;re flexible — vendor fee, revenue share,
               or a donation model all work.
             </p>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg">
+            <Image
+              src="/richmond-event-tent.jpg"
+              alt="Event tent stocked with custom USA Rowing and event long-sleeve shirts"
+              fill
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="object-cover"
+            />
           </div>
         </div>
       </section>
