@@ -51,13 +51,13 @@ export default function ServicesPage() {
               </Link>
             </div>
             <div>
-              <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 lg:p-8">
-                <div className="grid sm:grid-cols-2 gap-8">
+              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-8">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-1 gap-6 sm:gap-8 lg:gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-3">
+                    <h3 className="text-lg font-bold text-gray-900 mb-3">
                       What we print on
                     </h3>
-                    <ul className="space-y-2 text-gray-600 text-sm">
+                    <ul className="space-y-2.5 text-gray-600">
                       {[
                         "T-shirts (short and long sleeve)",
                         "Hoodies and sweatshirts",
@@ -66,16 +66,17 @@ export default function ServicesPage() {
                         "Tote bags",
                       ].map((item) => (
                         <li key={item} className="flex items-start gap-2">
-                          <span className="text-[#00693e]">–</span> {item}
+                          <span className="text-[#00693e] mt-0.5">✓</span>
+                          <span>{item}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-3">
+                    <h3 className="text-lg font-bold text-gray-900 mb-3">
                       Who we work with
                     </h3>
-                    <ul className="space-y-2 text-gray-600 text-sm">
+                    <ul className="space-y-2.5 text-gray-600">
                       {[
                         "Youth and adult athletic teams",
                         "Schools and parent organizations",
@@ -85,18 +86,19 @@ export default function ServicesPage() {
                         "Event organizers",
                       ].map((item) => (
                         <li key={item} className="flex items-start gap-2">
-                          <span className="text-[#00693e]">–</span> {item}
+                          <span className="text-[#00693e] mt-0.5">✓</span>
+                          <span>{item}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
                 </div>
               </div>
-              <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 mt-6">
-                <h3 className="font-semibold text-gray-900 mb-2">
+              <div className="border border-[#00693e] rounded-lg p-5 md:p-8 bg-[#f4fbf7] mt-6">
+                <h3 className="text-lg font-bold text-gray-900 mb-2">
                   Print Specifications
                 </h3>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 leading-relaxed">
                   We print up to{" "}
                   <strong className="text-gray-900">6 colors</strong> per
                   design. Minimum order quantities vary - contact us for details
@@ -128,13 +130,13 @@ export default function ServicesPage() {
               </Link>
             </div>
             <div>
-              <div className="bg-white border border-gray-200 rounded-lg p-6 lg:p-8">
-                <div className="grid sm:grid-cols-2 gap-8">
+              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-8">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-1 gap-6 sm:gap-8 lg:gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-3">
+                    <h3 className="text-lg font-bold text-gray-900 mb-3">
                       What we embroider
                     </h3>
-                    <ul className="space-y-2 text-gray-600 text-sm">
+                    <ul className="space-y-2.5 text-gray-600">
                       {[
                         "Polo shirts",
                         "Hats and caps",
@@ -143,16 +145,17 @@ export default function ServicesPage() {
                         "Bags and accessories",
                       ].map((item) => (
                         <li key={item} className="flex items-start gap-2">
-                          <span className="text-[#00693e]">–</span> {item}
+                          <span className="text-[#00693e] mt-0.5">✓</span>
+                          <span>{item}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-3">
+                    <h3 className="text-lg font-bold text-gray-900 mb-3">
                       Best for
                     </h3>
-                    <ul className="space-y-2 text-gray-600 text-sm">
+                    <ul className="space-y-2.5 text-gray-600">
                       {[
                         "Corporate and business branding",
                         "Staff and team uniforms",
@@ -160,7 +163,8 @@ export default function ServicesPage() {
                         "Premium gifts and awards",
                       ].map((item) => (
                         <li key={item} className="flex items-start gap-2">
-                          <span className="text-[#00693e]">–</span> {item}
+                          <span className="text-[#00693e] mt-0.5">✓</span>
+                          <span>{item}</span>
                         </li>
                       ))}
                     </ul>
@@ -195,13 +199,13 @@ export default function ServicesPage() {
               </Link>
             </div>
             <div>
-              <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 lg:p-8">
-                <div className="grid sm:grid-cols-2 gap-8">
+              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-8">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-1 gap-6 sm:gap-8 lg:gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-3">
+                    <h3 className="text-lg font-bold text-gray-900 mb-3">
                       What we bring
                     </h3>
-                    <ul className="space-y-2 text-gray-600 text-sm">
+                    <ul className="space-y-2.5 text-gray-600">
                       {[
                         "Pre-printed event apparel by size",
                         "On-site personalization equipment",
@@ -209,16 +213,17 @@ export default function ServicesPage() {
                         "A professional vendor setup",
                       ].map((item) => (
                         <li key={item} className="flex items-start gap-2">
-                          <span className="text-[#00693e]">–</span> {item}
+                          <span className="text-[#00693e] mt-0.5">✓</span>
+                          <span>{item}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-3">
+                    <h3 className="text-lg font-bold text-gray-900 mb-3">
                       Great for
                     </h3>
-                    <ul className="space-y-2 text-gray-600 text-sm">
+                    <ul className="space-y-2.5 text-gray-600">
                       {[
                         "Youth sports tournaments",
                         "School field days and fundraisers",
@@ -227,7 +232,8 @@ export default function ServicesPage() {
                         "Corporate outings",
                       ].map((item) => (
                         <li key={item} className="flex items-start gap-2">
-                          <span className="text-[#00693e]">–</span> {item}
+                          <span className="text-[#00693e] mt-0.5">✓</span>
+                          <span>{item}</span>
                         </li>
                       ))}
                     </ul>
