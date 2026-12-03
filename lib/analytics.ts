@@ -1,7 +1,7 @@
 // Google Tag Manager container for biggreents.com.
-// Leave empty until the Big Green T's GTM container exists. While empty,
-// no tracking loads and the cookie banner stays hidden.
-export const GTM_ID = "";
+// Big Green T's container (owned by info@biggreents.com). Set to "" to turn off
+// tracking, the cookie banner and the footer Cookie Settings link.
+export const GTM_ID = "GTM-TVZ3P5C3";
 
 export const CONSENT_STORAGE_KEY = "bgt-consent";
 export const CONSENT_OPEN_EVENT = "bgt:open-cookie-settings";
