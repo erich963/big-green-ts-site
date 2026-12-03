@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Large screens: scale the whole layout with the window so a big monitor
+   shows a proportionally larger version of the 1440px design (text, spacing
+   and content width all grow together). Capped at about 2500px wide. */
+@media (min-width: 1440px) {
+  html {
+    font-size: min(1.1111vw, 28px);
+  }
+}
+
 @keyframes marquee {
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
