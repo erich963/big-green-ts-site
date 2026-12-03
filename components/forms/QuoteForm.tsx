@@ -1,6 +1,5 @@
 import { FORM_ENDPOINTS } from "@/lib/forms";
 import {
-  ArtworkField,
   ContactFields,
   Field,
   FormMeta,
@@ -12,12 +11,7 @@ import {
 
 export default function QuoteForm() {
   return (
-    <form
-      className="space-y-5"
-      action={FORM_ENDPOINTS.quote}
-      method="POST"
-      encType="multipart/form-data"
-    >
+    <form className="space-y-5" action={FORM_ENDPOINTS.quote} method="POST">
       <FormMeta formName="Quote Request" subject="New Quote Request — Big Green T's" />
       <NameFields />
       <ContactFields />
@@ -47,7 +41,14 @@ export default function QuoteForm() {
         required
         placeholder="Garment type, colors, print locations, sizes..."
       />
-      <ArtworkField />
+      {/* File uploads need a paid Formspree plan; swap this note for <ArtworkField /> after upgrading. */}
+      <p className="text-sm text-gray-600 bg-gray-50 border border-gray-200 rounded px-3 py-2.5">
+        Have artwork? Email it to{" "}
+        <a href="mailto:info@biggreents.com" className="text-[#00693e] font-medium hover:underline">
+          info@biggreents.com
+        </a>{" "}
+        after submitting this form.
+      </p>
       <SubmitButton label="Request a Quote" />
     </form>
   );
