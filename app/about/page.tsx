@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "About | Big Green T's",
   description:
-    "Family-owned custom screen printing and embroidery in Lebanon, NH since 1987. Serving the Upper Valley - New Hampshire and Vermont - for nearly 40 years.",
+    "Family-owned custom screen printing and embroidery in Lebanon, NH since 1987. Serving the Upper Valley - New Hampshire and Vermont - for nearly 40 years.",
 };
 
 export default function AboutPage() {
@@ -39,7 +39,7 @@ export default function AboutPage() {
                 Big Green T&apos;s has been part of the Upper Valley community
                 since 1987. Based in Lebanon, NH, what started as a small
                 custom printing operation has grown into one of the most trusted
-                names in custom apparel in the region - serving schools, sports
+                names in custom apparel in the region - serving schools, sports
                 teams, businesses, and community organizations across New
                 Hampshire and Vermont for nearly 40 years.
               </p>
@@ -52,11 +52,11 @@ export default function AboutPage() {
               <div className="space-y-4">
                 <p className="text-gray-600 text-lg leading-relaxed">
                   Brian graduated from Dartmouth College in 1986 and started
-                  Big Green T&apos;s the following year - a name that wears its
+                  Big Green T&apos;s the following year - a name that wears its
                   roots on its sleeve.
                 </p>
                 <p className="text-gray-600 text-lg leading-relaxed">
-                  Our name comes from our roots near Dartmouth College - and the
+                  Our name comes from our roots near Dartmouth College - and the
                   green that&apos;s woven through everything we do. The
                   connection to that community shaped how we think about work:
                   do it well, stand behind it, and build something lasting.
@@ -72,7 +72,7 @@ export default function AboutPage() {
                 We&apos;re a family business, and that matters. We&apos;re
                 not a large print company with a ticket number and a call
                 center. When you work with us, you talk to people who care
-                about getting your order right - and who want to still be
+                about getting your order right - and who want to still be
                 working with you ten years from now.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed mt-4">
@@ -141,7 +141,7 @@ export default function AboutPage() {
             </h2>
             <p className="text-gray-600 mb-6">
               Whether it&apos;s your first order or your hundredth, we treat
-              every request the same way - with care and a straight answer.
+              every request the same way - with care and a straight answer.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/quote-request" className="btn-primary">

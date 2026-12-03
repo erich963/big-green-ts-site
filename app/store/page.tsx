@@ -5,7 +5,7 @@ import { events, sports, isEventFeatured } from "@/data/store";
 export const metadata: Metadata = {
   title: "Event Apparel Store | Big Green T's",
   description:
-    "Shop event apparel and sport-specific gear from Big Green T's. Recent event shirts, hoodies, and more - order online and we'll handle the rest.",
+    "Shop event apparel and sport-specific gear from Big Green T's. Recent event shirts, hoodies, and more - order online and we'll handle the rest.",
 };
 
 export default function StorePage() {
@@ -105,7 +105,7 @@ export default function StorePage() {
             Shop by Sport
           </h2>
           <p className="text-gray-600 mb-8">
-            Sport-specific apparel available year-round - not tied to any single
+            Sport-specific apparel available year-round - not tied to any single
             event.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -140,7 +140,7 @@ export default function StorePage() {
               Past Events
             </h2>
             <p className="text-gray-600 mb-8">
-              Limited quantities may still be available - reach out to ask.
+              Limited quantities may still be available - reach out to ask.
             </p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {pastEvents.map((event) => (

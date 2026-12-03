@@ -20,7 +20,7 @@ export default function ScreenPrintingPage() {
             Screen Printing
           </h1>
           <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
-            Clean, durable prints across every order - for teams, businesses,
+            Clean, durable prints across every order - for teams, businesses,
             events, and organizations of all sizes.
           </p>
         </div>
@@ -39,7 +39,7 @@ export default function ScreenPrintingPage() {
             <p className="text-gray-600 text-lg leading-relaxed mb-10">
               Whether you&apos;re outfitting a youth sports team, ordering staff
               shirts for your business, or running event apparel for hundreds of
-              attendees - screen printing delivers consistent quality at the
+              attendees - screen printing delivers consistent quality at the
               right price.
             </p>
 
@@ -90,7 +90,7 @@ export default function ScreenPrintingPage() {
               <p className="text-gray-600 text-sm">
                 We print up to{" "}
                 <strong className="text-gray-900">6 colors</strong> per design.
-                Minimum order quantities vary - contact us for details based on
+                Minimum order quantities vary - contact us for details based on
                 your project. We work with your artwork files or can help with
                 design preparation.
               </p>
@@ -107,7 +107,7 @@ export default function ScreenPrintingPage() {
           </h2>
           <p className="text-gray-600 mb-8 max-w-2xl">
             Not sure what style or garment you&apos;re looking for? Browse our
-            two primary suppliers below - then reach out and we&apos;ll help
+            two primary suppliers below - then reach out and we&apos;ll help
             you pick the right product for your order.
           </p>
           <div className="grid sm:grid-cols-2 gap-6 max-w-2xl">
@@ -124,7 +124,7 @@ export default function ScreenPrintingPage() {
                 S&amp;S Activewear
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                A huge selection of blank apparel - t-shirts, hoodies, polos,
+                A huge selection of blank apparel - t-shirts, hoodies, polos,
                 hats, and more from top brands like Gildan, Next Level, and
                 Port &amp; Company.
               </p>
@@ -146,7 +146,7 @@ export default function ScreenPrintingPage() {
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
                 Premium wholesale apparel including Port Authority, Sport-Tek,
-                District, and more - great for corporate, team, and event
+                District, and more - great for corporate, team, and event
                 orders.
               </p>
               <span className="text-[#00693e] font-semibold text-sm">
@@ -164,7 +164,7 @@ export default function ScreenPrintingPage() {
             Ready to Get a Quote?
           </h2>
           <p className="text-green-100 mb-8 max-w-md mx-auto text-lg">
-            Tell us about your project - quantity, garment type, colors, and
+            Tell us about your project - quantity, garment type, colors, and
             timeline. We&apos;ll get back to you with a straight answer.
           </p>
           <Link

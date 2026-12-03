@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Services | Big Green T's",
   description:
-    "Custom screen printing and embroidery in Lebanon, NH. Serving the Upper Valley - New Hampshire and Vermont - since 1987.",
+    "Custom screen printing and embroidery in Lebanon, NH. Serving the Upper Valley - New Hampshire and Vermont - since 1987.",
 };
 
 export default function ServicesPage() {
@@ -12,18 +13,30 @@ export default function ServicesPage() {
     <>
       {/* ── PAGE HEADER ── */}
       <section className="section bg-white border-b border-gray-100">
-        <div className="container-content">
-          <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
-            What We Offer
-          </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Services
-          </h1>
-          <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
-            We keep it straightforward. Three core services, done well - for
-            every kind of group, organization, and business across the Upper
-            Valley and beyond.
-          </p>
+        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] gap-10 lg:gap-14 items-center">
+          <div>
+            <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
+              What We Offer
+            </p>
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+              Services
+            </h1>
+            <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
+              We keep it straightforward. Three core services, done well - for
+              every kind of group, organization, and business across the Upper
+              Valley and beyond.
+            </p>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg">
+            <Image
+              src="/lacrosse-hoodies.jpg"
+              alt="Stacks of screen printed NH Lacrosse hoodies in pink, purple, navy, blue and teal"
+              fill
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="object-cover"
+              priority
+            />
+          </div>
         </div>
       </section>
 
@@ -40,8 +53,8 @@ export default function ServicesPage() {
             <p className="text-gray-600 text-lg leading-relaxed mb-8">
               Screen printing is what we&apos;ve built our reputation on for
               nearly 40 years. It&apos;s the most cost-effective method for
-              larger quantities, produces vibrant and durable results, and
-              works on virtually any garment type.
+              larger quantities, produces vibrant and durable results, and works
+              on virtually any garment type.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-8 mb-10">
@@ -91,7 +104,7 @@ export default function ServicesPage() {
               <p className="text-gray-600 text-sm">
                 We print up to{" "}
                 <strong className="text-gray-900">6 colors</strong> per design.
-                Minimum order quantities vary - contact us for details based on
+                Minimum order quantities vary - contact us for details based on
                 your project. We work with your artwork files or can help with
                 design preparation.
               </p>
@@ -112,8 +125,8 @@ export default function ServicesPage() {
               Embroidery
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed mb-8">
-              When you need a polished, professional finish - think uniforms,
-              corporate gear, or branded giveaways - embroidery is the right
+              When you need a polished, professional finish - think uniforms,
+              corporate gear, or branded giveaways - embroidery is the right
               choice. The stitching holds up wash after wash and looks sharp on
               any garment.
             </p>
@@ -138,9 +151,7 @@ export default function ServicesPage() {
                 </ul>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-3">
-                  Best for
-                </h3>
+                <h3 className="font-semibold text-gray-900 mb-3">Best for</h3>
                 <ul className="space-y-2 text-gray-600 text-sm">
                   {[
                     "Corporate and business branding",
@@ -179,7 +190,7 @@ export default function ServicesPage() {
             <p className="text-gray-600 text-lg leading-relaxed mb-8">
               Beyond print-and-ship orders, we offer a full on-site event
               merchandising service. We pre-print your apparel in advance and
-              show up to your event as a vendor - stocked, set up, and ready to
+              show up to your event as a vendor - stocked, set up, and ready to
               personalize shirts for attendees on the spot, including adding
               names and numbers for kids.
             </p>
@@ -203,9 +214,7 @@ export default function ServicesPage() {
                 </ul>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-3">
-                  Great for
-                </h3>
+                <h3 className="font-semibold text-gray-900 mb-3">Great for</h3>
                 <ul className="space-y-2 text-gray-600 text-sm">
                   {[
                     "Youth sports tournaments",

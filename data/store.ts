@@ -23,7 +23,7 @@ export interface EventStore {
   date: string;        // YYYY-MM-DD  ← event date (not when it was added)
   sport: string;
   description: string;
-  featuredDays?: number; // default 60 - how long to show in Featured
+  featuredDays?: number; // default 60 - how long to show in Featured
   products: Product[];
 }
 
@@ -69,7 +69,7 @@ export const events: EventStore[] = [
       {
         id: "htc26-tee",
         name: "Hank Tenney Classic Tee",
-        description: "Official event tee - screen printed with the 2026 Hank Tenney Classic design.",
+        description: "Official event tee - screen printed with the 2026 Hank Tenney Classic design.",
         price: 25,
         sizes: ["YS", "YM", "YL", "S", "M", "L", "XL", "2XL"],
         image: null,
@@ -90,7 +90,7 @@ export const events: EventStore[] = [
     date: "2026-03-15",
     sport: "Running",
     description:
-      "Race apparel from the 2026 Shamrock Shuffle - available in limited quantities.",
+      "Race apparel from the 2026 Shamrock Shuffle - available in limited quantities.",
     products: [
       {
         id: "ss26-race-tee",
@@ -103,7 +103,7 @@ export const events: EventStore[] = [
       {
         id: "ss26-hoodie",
         name: "Shamrock Shuffle Hoodie",
-        description: "Finisher hoodie - soft pullover with the 2026 Shamrock Shuffle design.",
+        description: "Finisher hoodie - soft pullover with the 2026 Shamrock Shuffle design.",
         price: 45,
         sizes: ["S", "M", "L", "XL", "2XL"],
         image: null,
@@ -143,7 +143,7 @@ export const sports: SportStore[] = [
       {
         id: "row-nothing-but-water",
         name: '"Nothing But Water" Tee',
-        description: "Classic rowing tee - available in multiple colors.",
+        description: "Classic rowing tee - available in multiple colors.",
         price: 22,
         sizes: ["YS", "YM", "YL", "S", "M", "L", "XL", "2XL"],
         image: null,
@@ -167,7 +167,7 @@ export const sports: SportStore[] = [
       {
         id: "bball-nothing-but-net",
         name: '"Nothing But Net" Tee',
-        description: "Basketball graphic tee - a fan favorite.",
+        description: "Basketball graphic tee - a fan favorite.",
         price: 22,
         sizes: ["YS", "YM", "YL", "S", "M", "L", "XL", "2XL"],
         image: null,
@@ -231,7 +231,7 @@ export const sports: SportStore[] = [
       {
         id: "gym-stick-it",
         name: '"Stick It" Tee',
-        description: "Gymnastics graphic tee - a crowd favorite at meets.",
+        description: "Gymnastics graphic tee - a crowd favorite at meets.",
         price: 22,
         sizes: ["YS", "YM", "YL", "S", "M", "L", "XL", "2XL"],
         image: null,
@@ -279,7 +279,7 @@ export const sports: SportStore[] = [
       {
         id: "run-race-tee",
         name: "Race Day Tee",
-        description: "Lightweight race tee - great for training and events.",
+        description: "Lightweight race tee - great for training and events.",
         price: 20,
         sizes: ["S", "M", "L", "XL", "2XL"],
         image: null,
