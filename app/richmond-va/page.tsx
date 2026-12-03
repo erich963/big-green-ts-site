@@ -53,8 +53,10 @@ export default function RichmondVAPage() {
         <Image
           src="/richmond-virginia.jpg"
           alt="Richmond, Virginia"
-          width={1000}
-          height={700}
+          width={1400}
+          height={933}
+          sizes="100vw"
+          quality={90}
           className="w-full h-full object-cover object-center"
           priority
         />

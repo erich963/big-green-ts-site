@@ -51,6 +51,20 @@ export default function EventMerchPage() {
         </div>
       </section>
 
+      {/* ── EVENT PHOTO ── */}
+      <div className="w-full overflow-hidden" style={{ height: "340px" }}>
+        <Image
+          src="/event-tent.jpg"
+          alt="Big Green T's on-site event apparel tent with custom sweatpants, tees and a heat press"
+          width={1600}
+          height={1200}
+          sizes="100vw"
+          quality={90}
+          className="w-full h-full object-cover object-[center_60%]"
+          priority
+        />
+      </div>
+
       {/* ── INTRO ── */}
       <section className="section bg-white">
         <div className="container-content">
