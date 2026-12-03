@@ -11,7 +11,7 @@ export default function ServicesPage() {
   return (
     <>
       {/* ── PAGE HEADER ── */}
-      <section className="section bg-gray-50 border-b border-gray-200">
+      <section className="section bg-white border-b border-gray-100">
         <div className="container-content">
           <div>
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">

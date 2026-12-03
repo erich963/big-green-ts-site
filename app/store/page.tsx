@@ -16,8 +16,8 @@ export default function StorePage() {
   return (
     <>
       {/* ── HEADER ── */}
-      <section className="section bg-white border-b border-gray-100">
-        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] gap-10 lg:gap-14 items-center">
+      <section className="section bg-white">
+        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.6fr)] gap-10 lg:gap-14 items-center">
           <div>
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
               Big Green T&apos;s
@@ -45,9 +45,9 @@ export default function StorePage() {
       </section>
 
       {/* ── HOW IT WORKS STRIP ── */}
-      <div className="bg-gray-50 border-b border-gray-200 py-4">
+      <div className="bg-gray-50 border-y border-gray-200 py-4">
         <div className="container-content">
-          <div className="flex flex-col items-center sm:flex-row gap-4 sm:gap-10 text-sm text-gray-600">
+          <div className="flex flex-col items-center sm:flex-row sm:justify-center gap-4 sm:gap-10 text-sm text-gray-600">
             <span>
               <span className="text-[#00693e] font-bold mr-2">1.</span>Browse
               and select your item + size
