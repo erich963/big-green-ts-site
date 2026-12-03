@@ -12,8 +12,8 @@ export default function ServicesPage() {
   return (
     <>
       {/* ── PAGE HEADER ── */}
-      <section className="section bg-white border-b border-gray-100">
-        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] gap-10 lg:gap-14 items-center">
+      <section className="section bg-[#f2f7f4] border-b border-[#00693e]/10">
+        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] gap-10 lg:gap-14 items-center">
           <div>
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
               What We Offer
@@ -27,7 +27,7 @@ export default function ServicesPage() {
               Valley and beyond.
             </p>
           </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg ring-1 ring-black/5">
             <Image
               src="/lacrosse-hoodies.jpg"
               alt="Stacks of screen printed NH Lacrosse hoodies in pink, purple, navy, blue and teal"
