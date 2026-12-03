@@ -25,7 +25,7 @@ export default function Header() {
             alt="Big Green T's"
             width={674}
             height={276}
-            className="h-11 md:h-14 w-auto"
+            className="h-12 md:h-[4.25rem] w-auto"
             priority
           />
         </Link>
