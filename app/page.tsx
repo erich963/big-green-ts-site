@@ -18,22 +18,22 @@ export default function Home() {
   return (
     <>
       {/* ── HERO ── */}
-      <section className="section bg-white border-b border-gray-100">
+      <section className="py-16 md:py-24 lg:py-32 bg-white border-b border-gray-100">
         <div className="container-content">
-          <div className="max-w-2xl">
+          <div className="max-w-3xl mx-auto text-center">
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-4">
               Lebanon, NH &nbsp;·&nbsp; Richmond, VA
             </p>
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
               Custom Screen Printing &amp; Embroidery Since 1987
             </h1>
-            <p className="text-lg text-gray-600 leading-relaxed mb-8">
+            <p className="text-lg lg:text-xl text-gray-600 leading-relaxed mb-10 max-w-2xl mx-auto">
               Proudly serving local businesses, community organizations, rec
               departments, teams, and schools across the Upper Valley of Vermont
               and New Hampshire (and beyond), with dependable service, quality
               work, and sensible pricing.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row sm:justify-center gap-4">
               <Link href="/quote-request" className="btn-primary text-center">
                 Request a Quote
               </Link>
