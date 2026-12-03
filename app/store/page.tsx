@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { events, sports, isEventFeatured } from "@/data/store";
 
 export const metadata: Metadata = {
@@ -16,18 +17,30 @@ export default function StorePage() {
     <>
       {/* ── HEADER ── */}
       <section className="section bg-white border-b border-gray-100">
-        <div className="container-content">
-          <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
-            Big Green T&apos;s
-          </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Event Apparel Store
-          </h1>
-          <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
-            Shop recent event apparel and sport-specific gear. See something you
-            like? Place an order and we&apos;ll reach out to confirm and process
-            payment.
-          </p>
+        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] gap-10 lg:gap-14 items-center">
+          <div>
+            <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
+              Big Green T&apos;s
+            </p>
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+              Event Apparel Store
+            </h1>
+            <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
+              Shop recent event apparel and sport-specific gear. See something
+              you like? Place an order and we&apos;ll reach out to confirm and
+              process payment.
+            </p>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg ring-1 ring-black/5">
+            <Image
+              src="/lacrosse-hoodies.jpg"
+              alt="Stacks of screen printed NH Lacrosse hoodies in pink, purple, navy, blue and teal"
+              fill
+              sizes="(min-width: 1024px) 40vw, 100vw"
+              className="object-cover"
+              priority
+            />
+          </div>
         </div>
       </section>
 
@@ -36,13 +49,16 @@ export default function StorePage() {
         <div className="container-content">
           <div className="flex flex-col items-center sm:flex-row gap-4 sm:gap-10 text-sm text-gray-600">
             <span>
-              <span className="text-[#00693e] font-bold mr-2">1.</span>Browse and select your item + size
+              <span className="text-[#00693e] font-bold mr-2">1.</span>Browse
+              and select your item + size
             </span>
             <span>
-              <span className="text-[#00693e] font-bold mr-2">2.</span>Submit your order request
+              <span className="text-[#00693e] font-bold mr-2">2.</span>Submit
+              your order request
             </span>
             <span>
-              <span className="text-[#00693e] font-bold mr-2">3.</span>We confirm and process payment over the phone
+              <span className="text-[#00693e] font-bold mr-2">3.</span>We
+              confirm and process payment over the phone
             </span>
           </div>
         </div>
@@ -99,7 +115,9 @@ export default function StorePage() {
       )}
 
       {/* ── SHOP BY SPORT ── */}
-      <section className={`section ${featuredEvents.length > 0 ? "bg-gray-50 border-t border-gray-200" : "bg-white"}`}>
+      <section
+        className={`section ${featuredEvents.length > 0 ? "bg-gray-50 border-t border-gray-200" : "bg-white"}`}
+      >
         <div className="container-content">
           <h2 className="text-2xl font-bold text-gray-900 mb-2">
             Shop by Sport

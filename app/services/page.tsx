@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Services | Big Green T's",
@@ -13,7 +12,7 @@ export default function ServicesPage() {
     <>
       {/* ── PAGE HEADER ── */}
       <section className="section bg-gray-50 border-b border-gray-200">
-        <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] gap-10 lg:gap-14 items-center">
+        <div className="container-content">
           <div>
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-3">
               What We Offer
@@ -26,16 +25,6 @@ export default function ServicesPage() {
               every kind of group, organization, and business across the Upper
               Valley and beyond.
             </p>
-          </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg ring-1 ring-black/5">
-            <Image
-              src="/lacrosse-hoodies.jpg"
-              alt="Stacks of screen printed NH Lacrosse hoodies in pink, purple, navy, blue and teal"
-              fill
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              className="object-cover"
-              priority
-            />
           </div>
         </div>
       </section>
