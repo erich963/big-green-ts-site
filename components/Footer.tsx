@@ -1,4 +1,6 @@
 import Link from "next/link";
+import CookieSettingsLink from "@/components/consent/CookieSettingsLink";
+import { GTM_ID } from "@/lib/analytics";
 
 export default function Footer() {
   return (
@@ -83,9 +85,14 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Big Green T&apos;s. All rights
             reserved.
           </span>
-          <Link href="/privacy" className="hover:text-white transition-colors">
-            Privacy Policy
-          </Link>
+          <span className="flex gap-4">
+            <Link href="/privacy" className="hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            {GTM_ID && (
+              <CookieSettingsLink className="hover:text-white transition-colors" />
+            )}
+          </span>
         </div>
       </div>
     </footer>
