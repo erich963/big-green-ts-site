@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import CookieSettingsLink from "@/components/consent/CookieSettingsLink";
+import { GTM_ID } from "@/lib/analytics";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Big Green T's",
   description:
-    "How Big Green T's collects, uses, and protects information submitted through biggreents.com.",
+    "How Big Green T's collects and uses information through biggreents.com.",
 };
 
-const EFFECTIVE_DATE = "December 3, 2026";
+const LAST_UPDATED = "December 3, 2026";
+
+const linkClass = "text-[#00693e] font-medium underline hover:text-[#004d2d]";
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -18,24 +21,9 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   );
 }
 
-function List({ items }: { items: React.ReactNode[] }) {
-  return (
-    <ul className="space-y-2 pl-5 list-disc marker:text-[#00693e]">
-      {items.map((item, i) => (
-        <li key={i}>{item}</li>
-      ))}
-    </ul>
-  );
-}
-
 function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-[#00693e] font-medium hover:underline"
-    >
+    <a href={href} target="_blank" rel="noopener noreferrer" className={linkClass}>
       {children}
     </a>
   );
@@ -48,224 +36,76 @@ export default function PrivacyPage() {
         <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-3">
           Privacy Policy
         </h1>
-        <p className="text-sm text-gray-500">Effective {EFFECTIVE_DATE}</p>
+        <p className="text-sm text-gray-500">Last updated: {LAST_UPDATED}</p>
 
         <p className="mt-8 text-lg text-gray-700 leading-relaxed">
-          Big Green T&apos;s (&ldquo;we,&rdquo; &ldquo;us&rdquo;) is a family-owned
-          screen printing and embroidery business in Lebanon, New Hampshire.
-          This policy explains what information we collect through
-          biggreents.com, how we use it, and the choices you have.
+          Big Green T&apos;s respects your privacy. This policy explains how we
+          collect and use information through our website.
         </p>
 
-        <Section title="Information you give us">
+        <Section title="Information We Collect">
           <p>
-            When you fill out a form on our site (quote request, event inquiry,
-            contact message, or store order), we collect what you enter, which
-            may include:
-          </p>
-          <List
-            items={[
-              "Your name, email address, and phone number",
-              "Your school, team, business, or event name",
-              "Project, event, and order details such as quantities, sizes, dates, and locations",
-              "Anything else you include in your message",
-            ]}
-          />
-          <p>
-            We also receive any information you send us directly by email or
-            share over the phone.
+            We collect information you provide when contacting us, requesting a
+            quote, or placing an order, including contact information and order
+            details. Our website may also collect browsing and device
+            information through cookies and similar technologies.
           </p>
         </Section>
 
-        <Section title="Information collected automatically">
+        <Section title="How We Use Your Information">
           <p>
-            With your permission, we use cookies and similar technologies to
-            understand how visitors use our site and to measure our advertising.
-            Analytics and advertising cookies are only set after you accept
-            them in our cookie banner or cookie preferences. This can
-            include your browser and device type, pages viewed, how you arrived
-            at our site (for example, a search or an ad), approximate location
-            based on IP address, and whether you submitted a form after clicking
-            an ad.
+            We use your information to respond to inquiries, fulfill orders,
+            improve our services, and measure website and advertising
+            performance. We share information with third-party service providers
+            as needed to operate our business and comply with legal obligations.
           </p>
-          <p>The tools we use for this are:</p>
-          <List
-            items={[
-              <>
-                <strong>Google Analytics 4</strong>, which gives us aggregated
-                reports on site traffic and usage.
-              </>,
-              <>
-                <strong>Google Ads</strong>, which measures whether our ads lead
-                to inquiries and may show our ads to people who have visited our
-                site (remarketing).
-              </>,
-            ]}
-          />
+        </Section>
+
+        <Section title="Cookies and Advertising">
           <p>
-            Google&apos;s use of this data is governed by its own policy. See{" "}
+            We use Google Analytics and Google Ads to analyze website traffic and
+            measure advertising performance. We and third-party providers,
+            including Google, may use cookies and device identifiers to display
+            advertisements across the internet based on previous visits to our
+            website.
+          </p>
+          <p>
+            You can manage your preferences through our website&apos;s{" "}
+            {GTM_ID ? <CookieSettingsLink className={linkClass} /> : "Cookie Settings"}{" "}
+            or{" "}
+            <ExternalLink href="https://myadcenter.google.com/">
+              Google&apos;s advertising settings
+            </ExternalLink>
+            . Learn more about{" "}
             <ExternalLink href="https://policies.google.com/technologies/partner-sites">
-              how Google uses information from sites that use its services
+              how Google uses your information
             </ExternalLink>
             .
           </p>
         </Section>
 
-        <Section title="How we use your information">
-          <List
-            items={[
-              "To respond to your questions and prepare quotes",
-              "To plan events and process store orders, including calling you to confirm details and take payment",
-              "To understand how our site is used and improve it",
-              "To measure and improve our advertising",
-              "To comply with legal obligations",
-            ]}
-          />
+        <Section title="Data Protection and Retention">
           <p>
-            We do not sell your personal information, and we do not add you to
-            a marketing email list from a form submission.
+            We take your privacy seriously and take reasonable steps to protect
+            your personal information. We retain information as needed for
+            business and legal purposes. You may contact us with any questions
+            or requests regarding your personal information.
           </p>
         </Section>
 
-        <Section title="Who we share it with">
-          <p>
-            We share information only with service providers that help us run
-            the business, and only as needed for them to do so:
-          </p>
-          <List
-            items={[
-              <>
-                <strong>Formspree</strong>, which receives form submissions and
-                delivers them to our email
-              </>,
-              <>
-                <strong>Google</strong>, which provides our email (Google
-                Workspace), analytics, and advertising tools
-              </>,
-              <>
-                <strong>Vercel</strong>, which hosts this website
-              </>,
-              <>
-                <strong>Square</strong>, which processes card payments taken
-                over the phone. Payment card details are never entered on this
-                website.
-              </>,
-            ]}
-          />
-          <p>
-            We may also disclose information if required by law or to protect
-            our rights, customers, or others.
-          </p>
-        </Section>
-
-        <Section title="Your choices">
-          <List
-            items={[
-              <>
-                <strong>Cookie preferences:</strong> when you first visit, you
-                can accept or decline cookies, or choose &ldquo;Manage
-                preferences&rdquo; to turn analytics or advertising cookies on
-                or off separately. You can change your
-                choice anytime with the &ldquo;Cookie Settings&rdquo; link at the
-                bottom of every page.
-              </>,
-              <>
-                <strong>Global Privacy Control:</strong> if your browser sends a
-                Global Privacy Control signal, we treat it as an opt-out and
-                do not set analytics or advertising cookies.
-              </>,
-              <>
-                You can also block or delete cookies in your browser settings.
-                The site will still work.
-              </>,
-              <>
-                You can opt out of Google Analytics with the{" "}
-                <ExternalLink href="https://tools.google.com/dlpage/gaoptout">
-                  Google Analytics opt-out browser add-on
-                </ExternalLink>
-                .
-              </>,
-              <>
-                You can control personalized Google ads in{" "}
-                <ExternalLink href="https://myadcenter.google.com/">
-                  My Ad Center
-                </ExternalLink>
-                , or opt out of interest-based ads from many companies at{" "}
-                <ExternalLink href="https://optout.aboutads.info/">
-                  aboutads.info
-                </ExternalLink>
-                .
-              </>,
-              <>
-                You can ask us to access, correct, or delete the information you
-                have sent us by emailing{" "}
-                <a
-                  href="mailto:info@biggreents.com"
-                  className="text-[#00693e] font-medium hover:underline"
-                >
-                  info@biggreents.com
-                </a>
-                .
-              </>,
-            ]}
-          />
-        </Section>
-
-        <Section title="How long we keep it">
-          <p>
-            We keep inquiry and order information for as long as we need it to
-            serve you, keep business and tax records, and handle repeat orders.
-            You can ask us to delete it at any time, unless we are required to
-            keep it by law.
-          </p>
-        </Section>
-
-        <Section title="Security">
-          <p>
-            Our site uses an encrypted (HTTPS) connection, and we limit access to
-            your information to the people who need it to run the business. No
-            method of transmission or storage is completely secure, but we take
-            reasonable steps to protect your information.
-          </p>
-        </Section>
-
-        <Section title="Children">
-          <p>
-            Our site is meant for adults, including parents, coaches, and event
-            organizers ordering on behalf of youth teams. We do not knowingly
-            collect personal information from children under 13. If you believe
-            a child has sent us information, contact us and we will delete it.
-          </p>
-        </Section>
-
-        <Section title="Changes to this policy">
-          <p>
-            We may update this policy from time to time. The effective date at
-            the top shows when it was last changed.
-          </p>
-        </Section>
-
-        <Section title="Contact us">
+        <Section title="Contact Us">
           <p>
             Big Green T&apos;s
             <br />
             85 Mechanic Street, Lebanon, NH 03766
             <br />
-            <a href="tel:+16034485261" className="text-[#00693e] font-medium hover:underline">
-              (603) 448-5261
-            </a>
-            <br />
-            <a
-              href="mailto:info@biggreents.com"
-              className="text-[#00693e] font-medium hover:underline"
-            >
+            <a href="mailto:info@biggreents.com" className={linkClass}>
               info@biggreents.com
             </a>
-          </p>
-          <p className="pt-4">
-            <Link href="/contact" className="text-[#00693e] font-medium hover:underline">
-              &larr; Back to Contact
-            </Link>
+            <br />
+            <a href="tel:+16034485261" className={linkClass}>
+              (603) 448-5261
+            </a>
           </p>
         </Section>
       </div>
