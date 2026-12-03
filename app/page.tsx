@@ -30,7 +30,7 @@ export default function Home() {
       <section className="section bg-white border-b border-gray-100">
         <div className="container-content grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] gap-10 lg:gap-14 items-center">
           <div>
-            <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-4">
+            <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-4 md:ml-0.5">
               Lebanon, NH &nbsp;·&nbsp; Richmond, VA
             </p>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-6">
