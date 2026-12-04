@@ -16,6 +16,11 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - Tried on Services: light green hero, then light gray (`bg-gray-50`, like other gray sections). Reverted to white on 2026-12-03 to revisit later.
 - Options: light gray hero on every inner page, light gray on Services only, or keep white.
 
+### Richmond reviews section (hidden)
+- Added: 2026-12-04 · Revisit: once real reviews are collected
+- The "What Event Organizers Say" section on the Richmond page had placeholder text ("Your review will appear here."), so it's hidden for now.
+- To turn it back on: add 2–3 real organizer quotes (name, event) to `app/richmond-va/page.tsx` and set `SHOW_REVIEWS = true`.
+
 ## Resolved
 
 _None yet._

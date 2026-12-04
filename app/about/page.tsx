@@ -37,11 +37,11 @@ export default function AboutPage() {
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed">
                 Big Green T&apos;s has been part of the Upper Valley community
-                since 1987. Based in Lebanon, NH, what started as a small
-                custom printing operation has grown into one of the most trusted
-                names in custom apparel in the region - serving schools, sports
-                teams, businesses, and community organizations across New
-                Hampshire and Vermont for nearly 40 years.
+                since 1987. Based in Lebanon, NH, what started as a small custom
+                printing operation has grown into one of the most trusted names
+                in custom apparel in the region - serving schools, sports teams,
+                businesses, and community organizations across New Hampshire and
+                Vermont for nearly 40 years.
               </p>
             </div>
 
@@ -51,8 +51,8 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4">
                 <p className="text-gray-600 text-lg leading-relaxed">
-                  Brian graduated from Dartmouth College in 1986 and started
-                  Big Green T&apos;s the following year - a name that wears its
+                  Brian graduated from Dartmouth College in 1986 and started Big
+                  Green T&apos;s the following year - a name that wears its
                   roots on its sleeve.
                 </p>
                 <p className="text-gray-600 text-lg leading-relaxed">
@@ -69,11 +69,11 @@ export default function AboutPage() {
                 Family-Owned, Relationship-Driven
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed">
-                We&apos;re a family business, and that matters. We&apos;re
-                not a large print company with a ticket number and a call
-                center. When you work with us, you talk to people who care
-                about getting your order right - and who want to still be
-                working with you ten years from now.
+                We&apos;re a family business, and that matters. We&apos;re not a
+                large print company with a ticket number and a call center. When
+                you work with us, you talk to people who care about getting your
+                order right - and who want to still be working with you ten
+                years from now.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed mt-4">
                 Many of our customers have been coming back for decades. That
@@ -88,11 +88,11 @@ export default function AboutPage() {
                 How We Work
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed">
-                We keep things simple. You tell us what you need, we give you
-                a straight answer on cost and timeline, and we get it done.
-                No surprises, no runaround. We review a proof with you before
-                anything is printed, and we don&apos;t consider a job done
-                until you&apos;re satisfied with the result.
+                We keep things simple. You tell us what you need, we give you a
+                straight answer on cost and timeline, and we get it done. No
+                surprises, no runaround. We review a proof with you before
+                anything is printed, and we don&apos;t consider a job done until
+                you&apos;re satisfied with the result.
               </p>
             </div>
           </div>
@@ -135,7 +135,7 @@ export default function AboutPage() {
       {/* ── CTA ── */}
       <section className="section bg-white">
         <div className="container-content">
-          <div className="max-w-xl">
+          <div className="max-w-xl mx-auto text-center">
             <h2 className="text-2xl font-bold text-gray-900 mb-3">
               Ready to Work Together?
             </h2>
@@ -143,7 +143,7 @@ export default function AboutPage() {
               Whether it&apos;s your first order or your hundredth, we treat
               every request the same way - with care and a straight answer.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row sm:justify-center gap-4">
               <Link href="/quote-request" className="btn-primary">
                 Request a Quote
               </Link>

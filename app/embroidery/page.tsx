@@ -81,15 +81,13 @@ export default function EmbroideryPage() {
             </div>
 
             <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
-              <h2 className="font-semibold text-gray-900 mb-2">
-                What to Know
-              </h2>
+              <h2 className="font-semibold text-gray-900 mb-2">What to Know</h2>
               <p className="text-gray-600 text-sm">
                 Embroidery works best for logos and text with clean lines and
                 defined shapes. We&apos;ll digitize your artwork for stitching
-                and review a proof with you before anything is produced.
-                Contact us with your logo and garment ideas and we&apos;ll
-                walk you through the options.
+                and review a proof with you before anything is produced. Contact
+                us with your logo and garment ideas and we&apos;ll walk you
+                through the options.
               </p>
             </div>
           </div>
@@ -98,16 +96,16 @@ export default function EmbroideryPage() {
 
       {/* ── CATALOGS ── */}
       <section className="section bg-gray-50 border-y border-gray-200">
-        <div className="container-content">
+        <div className="container-content text-center">
           <h2 className="text-2xl font-bold text-gray-900 mb-2">
             Browse Our Supplier Catalogs
           </h2>
-          <p className="text-gray-600 mb-8 max-w-2xl">
+          <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
             Not sure what style or garment you&apos;re looking for? Browse our
-            two primary suppliers below - then reach out and we&apos;ll help
-            you pick the right product for your order.
+            two primary suppliers below - then reach out and we&apos;ll help you
+            pick the right product for your order.
           </p>
-          <div className="grid sm:grid-cols-2 gap-6 max-w-2xl">
+          <div className="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto text-left">
             <a
               href="https://www.ssactivewear.com"
               target="_blank"
@@ -122,8 +120,8 @@ export default function EmbroideryPage() {
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
                 A huge selection of blank apparel - polos, hats, jackets, and
-                more from top brands like Gildan, Next Level, and Port
-                &amp; Company.
+                more from top brands like Gildan, Next Level, and Port &amp;
+                Company.
               </p>
               <span className="text-[#00693e] font-semibold text-sm">
                 Browse catalog &rarr;
@@ -158,7 +156,7 @@ export default function EmbroideryPage() {
       <section className="section bg-[#00693e]">
         <div className="container-content text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
-            Ready to Get a Quote?
+            Ready to Get Started?
           </h2>
           <p className="text-green-100 mb-8 max-w-md mx-auto text-lg">
             Send us your logo, tell us what you&apos;re looking for, and

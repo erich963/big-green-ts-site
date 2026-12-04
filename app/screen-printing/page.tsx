@@ -101,16 +101,16 @@ export default function ScreenPrintingPage() {
 
       {/* ── CATALOGS ── */}
       <section className="section bg-gray-50 border-y border-gray-200">
-        <div className="container-content">
+        <div className="container-content text-center">
           <h2 className="text-2xl font-bold text-gray-900 mb-2">
             Browse Our Supplier Catalogs
           </h2>
-          <p className="text-gray-600 mb-8 max-w-2xl">
+          <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
             Not sure what style or garment you&apos;re looking for? Browse our
-            two primary suppliers below - then reach out and we&apos;ll help
-            you pick the right product for your order.
+            two primary suppliers below - then reach out and we&apos;ll help you
+            pick the right product for your order.
           </p>
-          <div className="grid sm:grid-cols-2 gap-6 max-w-2xl">
+          <div className="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto text-left">
             <a
               href="https://www.ssactivewear.com"
               target="_blank"
@@ -125,8 +125,8 @@ export default function ScreenPrintingPage() {
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
                 A huge selection of blank apparel - t-shirts, hoodies, polos,
-                hats, and more from top brands like Gildan, Next Level, and
-                Port &amp; Company.
+                hats, and more from top brands like Gildan, Next Level, and Port
+                &amp; Company.
               </p>
               <span className="text-[#00693e] font-semibold text-sm">
                 Browse catalog &rarr;
@@ -161,7 +161,7 @@ export default function ScreenPrintingPage() {
       <section className="section bg-[#00693e]">
         <div className="container-content text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
-            Ready to Get a Quote?
+            Ready to Get Started?
           </h2>
           <p className="text-green-100 mb-8 max-w-md mx-auto text-lg">
             Tell us about your project - quantity, garment type, colors, and

@@ -3,7 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "On-Site Event Apparel & Live Personalization | Richmond, VA | Big Green T's",
+  title:
+    "On-Site Event Apparel & Live Personalization | Richmond, VA | Big Green T's",
   description:
     "Richmond-based event apparel vendor. We bring pre-printed shirts and a live heat press to tournaments, races, gymnastics meets, and community events in and around Richmond, VA. On-site personalization - names and numbers added on the spot.",
 };
@@ -18,6 +19,9 @@ const richmondEvents = [
   "Corporate Outings",
   "Charity Events & Awareness Walks",
 ];
+
+// Turn on once real event organizer reviews replace the placeholders.
+const SHOW_REVIEWS = false;
 
 export default function RichmondVAPage() {
   return (
@@ -67,8 +71,8 @@ export default function RichmondVAPage() {
         <div className="container-content">
           <div className="max-w-3xl">
             <p className="text-gray-600 text-lg leading-relaxed mb-5">
-              We bring a full event apparel setup directly to tournaments, races,
-              meets, and community events in and around Richmond, VA.
+              We bring a full event apparel setup directly to tournaments,
+              races, meets, and community events in and around Richmond, VA.
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-10">
               Instead of generic merch, we offer pre-printed apparel and
@@ -91,8 +95,13 @@ export default function RichmondVAPage() {
                   "Fast turnaround so attendees don't miss the moment",
                   "Clean, professional setup that fits seamlessly into your event",
                 ].map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-gray-700">
-                    <span className="text-[#00693e] font-bold mt-0.5 shrink-0">✓</span>
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 text-gray-700"
+                  >
+                    <span className="text-[#00693e] font-bold mt-0.5 shrink-0">
+                      ✓
+                    </span>
                     {item}
                   </li>
                 ))}
@@ -110,7 +119,9 @@ export default function RichmondVAPage() {
           </h2>
           <div className="grid sm:grid-cols-3 gap-5 md:gap-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
-              <h3 className="font-bold text-gray-900 mb-3">Custom Event Tees</h3>
+              <h3 className="font-bold text-gray-900 mb-3">
+                Custom Event Tees
+              </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
                 Pre-printed with your event&apos;s design, branding, and date.
                 Sorted by size and ready to go. The shirts that make your
@@ -128,7 +139,9 @@ export default function RichmondVAPage() {
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
-              <h3 className="font-bold text-gray-900 mb-3">Heat Press Station</h3>
+              <h3 className="font-bold text-gray-900 mb-3">
+                Heat Press Station
+              </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
                 Live heat press for on-site personalization - names, numbers,
                 and custom transfers applied while attendees wait. A standout
@@ -190,8 +203,8 @@ export default function RichmondVAPage() {
             Richmond Events We&apos;re Built For
           </h2>
           <p className="text-gray-600 mb-8">
-            From youth sports tournaments to community festivals, we work
-            events of all sizes across the Richmond area.
+            From youth sports tournaments to community festivals, we work events
+            of all sizes across the Richmond area.
           </p>
           <div className="flex flex-wrap gap-3">
             {richmondEvents.map((item) => (
@@ -225,8 +238,8 @@ export default function RichmondVAPage() {
             </p>
             <p className="text-gray-600 leading-relaxed">
               Depending on the arrangement, a portion of proceeds can go back to
-              your organization. We&apos;re flexible - vendor fee, revenue share,
-              or a donation model all work.
+              your organization. We&apos;re flexible - vendor fee, revenue
+              share, or a donation model all work.
             </p>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg">
@@ -241,29 +254,52 @@ export default function RichmondVAPage() {
         </div>
       </section>
 
-      {/* ── REVIEWS ── */}
-      <section className="section bg-white">
-        <div className="container-content">
-          <h2 className="text-3xl font-bold text-gray-900 mb-12 text-center">
-            What Event Organizers Say
-          </h2>
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              { quote: "Your review will appear here.", name: "Event Organizer", event: "Event Name, Richmond VA" },
-              { quote: "Your review will appear here.", name: "Event Organizer", event: "Event Name, Richmond VA" },
-              { quote: "Your review will appear here.", name: "Event Organizer", event: "Event Name, Richmond VA" },
-            ].map(({ quote, name, event }, i) => (
-              <div key={i} className="bg-gray-50 border border-gray-200 rounded-lg p-6 flex flex-col gap-4">
-                <p className="text-gray-600 text-sm leading-relaxed italic">&ldquo;{quote}&rdquo;</p>
-                <div className="mt-auto pt-4 border-t border-gray-100">
-                  <p className="font-semibold text-gray-900 text-sm">{name}</p>
-                  <p className="text-gray-400 text-xs mt-0.5">{event}</p>
-                </div>
+      {/* ── REVIEWS ── hidden until real reviews are in (see REMINDERS.md) */}
+      {SHOW_REVIEWS && (
+        <>
+          <section className="section bg-white">
+            <div className="container-content">
+              <h2 className="text-3xl font-bold text-gray-900 mb-12 text-center">
+                What Event Organizers Say
+              </h2>
+              <div className="grid md:grid-cols-3 gap-8">
+                {[
+                  {
+                    quote: "Your review will appear here.",
+                    name: "Event Organizer",
+                    event: "Event Name, Richmond VA",
+                  },
+                  {
+                    quote: "Your review will appear here.",
+                    name: "Event Organizer",
+                    event: "Event Name, Richmond VA",
+                  },
+                  {
+                    quote: "Your review will appear here.",
+                    name: "Event Organizer",
+                    event: "Event Name, Richmond VA",
+                  },
+                ].map(({ quote, name, event }, i) => (
+                  <div
+                    key={i}
+                    className="bg-gray-50 border border-gray-200 rounded-lg p-6 flex flex-col gap-4"
+                  >
+                    <p className="text-gray-600 text-sm leading-relaxed italic">
+                      &ldquo;{quote}&rdquo;
+                    </p>
+                    <div className="mt-auto pt-4 border-t border-gray-100">
+                      <p className="font-semibold text-gray-900 text-sm">
+                        {name}
+                      </p>
+                      <p className="text-gray-400 text-xs mt-0.5">{event}</p>
+                    </div>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
+            </div>
+          </section>
+        </>
+      )}
 
       {/* ── CTA ── */}
       <section className="section bg-[#00693e]">
@@ -320,17 +356,23 @@ export default function RichmondVAPage() {
                 schools, and organizations - 1–6 color printing on t-shirts,
                 hoodies, and more.
               </p>
-              <Link href="/services" className="text-[#00693e] font-semibold text-sm hover:underline">
+              <Link
+                href="/services"
+                className="text-[#00693e] font-semibold text-sm hover:underline"
+              >
                 View screen printing &rarr;
               </Link>
             </div>
             <div className="border border-gray-200 rounded-lg p-5 md:p-6 bg-white">
               <h3 className="font-bold text-gray-900 mb-2">Embroidery</h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                Embroidered polos, hats, and jackets for Richmond businesses
-                and teams - clean, durable, and professional.
+                Embroidered polos, hats, and jackets for Richmond businesses and
+                teams - clean, durable, and professional.
               </p>
-              <Link href="/services" className="text-[#00693e] font-semibold text-sm hover:underline">
+              <Link
+                href="/services"
+                className="text-[#00693e] font-semibold text-sm hover:underline"
+              >
                 View embroidery &rarr;
               </Link>
             </div>

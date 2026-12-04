@@ -32,7 +32,7 @@ export default function ServicesPage() {
       {/* ── SCREEN PRINTING ── */}
       <section className="section bg-white">
         <div className="container-content">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
             <div>
               <div className="inline-block bg-[#e8f5ee] text-[#00693e] text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded mb-4">
                 Primary Service
@@ -51,13 +51,13 @@ export default function ServicesPage() {
               </Link>
             </div>
             <div>
-              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-8">
-                <div className="grid sm:grid-cols-2 lg:grid-cols-1 gap-6 sm:gap-8 lg:gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
+              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
+                <div className="grid md:grid-cols-2 lg:grid-cols-1 gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
                   <div>
                     <h3 className="text-lg font-bold text-gray-900 mb-3">
                       What we print on
                     </h3>
-                    <ul className="space-y-2.5 text-gray-600">
+                    <ul className="space-y-2.5 text-gray-600 text-[0.9375rem]">
                       {[
                         "T-shirts (short and long sleeve)",
                         "Hoodies and sweatshirts",
@@ -76,7 +76,7 @@ export default function ServicesPage() {
                     <h3 className="text-lg font-bold text-gray-900 mb-3">
                       Who we work with
                     </h3>
-                    <ul className="space-y-2.5 text-gray-600">
+                    <ul className="space-y-2.5 text-gray-600 text-[0.9375rem]">
                       {[
                         "Youth and adult athletic teams",
                         "Schools and parent organizations",
@@ -94,18 +94,6 @@ export default function ServicesPage() {
                   </div>
                 </div>
               </div>
-              <div className="border border-[#00693e] rounded-lg p-5 md:p-8 bg-[#f4fbf7] mt-6">
-                <h3 className="text-lg font-bold text-gray-900 mb-2">
-                  Print Specifications
-                </h3>
-                <p className="text-gray-600 leading-relaxed">
-                  We print up to{" "}
-                  <strong className="text-gray-900">6 colors</strong> per
-                  design. Minimum order quantities vary - contact us for details
-                  based on your project. We work with your artwork files or can
-                  help with design preparation.
-                </p>
-              </div>
             </div>
           </div>
         </div>
@@ -114,7 +102,7 @@ export default function ServicesPage() {
       {/* ── EMBROIDERY ── */}
       <section className="section bg-gray-50 border-y border-gray-200">
         <div className="container-content">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
                 Embroidery
@@ -130,13 +118,13 @@ export default function ServicesPage() {
               </Link>
             </div>
             <div>
-              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-8">
-                <div className="grid sm:grid-cols-2 lg:grid-cols-1 gap-6 sm:gap-8 lg:gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
+              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
+                <div className="grid md:grid-cols-2 lg:grid-cols-1 gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
                   <div>
                     <h3 className="text-lg font-bold text-gray-900 mb-3">
                       What we embroider
                     </h3>
-                    <ul className="space-y-2.5 text-gray-600">
+                    <ul className="space-y-2.5 text-gray-600 text-[0.9375rem]">
                       {[
                         "Polo shirts",
                         "Hats and caps",
@@ -155,7 +143,7 @@ export default function ServicesPage() {
                     <h3 className="text-lg font-bold text-gray-900 mb-3">
                       Best for
                     </h3>
-                    <ul className="space-y-2.5 text-gray-600">
+                    <ul className="space-y-2.5 text-gray-600 text-[0.9375rem]">
                       {[
                         "Corporate and business branding",
                         "Staff and team uniforms",
@@ -179,7 +167,7 @@ export default function ServicesPage() {
       {/* ── EVENTS ── */}
       <section className="section bg-white">
         <div className="container-content">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
             <div>
               <div className="inline-block bg-[#e8f5ee] text-[#00693e] text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded mb-4">
                 On-Site Service
@@ -199,13 +187,13 @@ export default function ServicesPage() {
               </Link>
             </div>
             <div>
-              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-8">
-                <div className="grid sm:grid-cols-2 lg:grid-cols-1 gap-6 sm:gap-8 lg:gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
+              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
+                <div className="grid md:grid-cols-2 lg:grid-cols-1 gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
                   <div>
                     <h3 className="text-lg font-bold text-gray-900 mb-3">
                       What we bring
                     </h3>
-                    <ul className="space-y-2.5 text-gray-600">
+                    <ul className="space-y-2.5 text-gray-600 text-[0.9375rem]">
                       {[
                         "Pre-printed event apparel by size",
                         "On-site personalization equipment",
@@ -223,7 +211,7 @@ export default function ServicesPage() {
                     <h3 className="text-lg font-bold text-gray-900 mb-3">
                       Great for
                     </h3>
-                    <ul className="space-y-2.5 text-gray-600">
+                    <ul className="space-y-2.5 text-gray-600 text-[0.9375rem]">
                       {[
                         "Youth sports tournaments",
                         "School field days and fundraisers",
