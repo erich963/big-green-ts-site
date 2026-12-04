@@ -57,7 +57,7 @@ export default function EmbroideryPage() {
                     "Bags and accessories",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
-                      <span className="text-[#00693e]">–</span> {item}
+                      <span className="text-[#00693e]">-</span> {item}
                     </li>
                   ))}
                 </ul>
@@ -73,7 +73,7 @@ export default function EmbroideryPage() {
                     "Country clubs and hospitality",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
-                      <span className="text-[#00693e]">–</span> {item}
+                      <span className="text-[#00693e]">-</span> {item}
                     </li>
                   ))}
                 </ul>

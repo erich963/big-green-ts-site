@@ -118,7 +118,7 @@ export default function Home() {
               </h3>
               <ul className="space-y-3 text-gray-600 mb-6">
                 {[
-                  "1–6 color prints with clean, consistent results",
+                  "1-6 color prints with clean, consistent results",
                   "Perfect for teams, businesses, and event apparel",
                   "Soft, durable prints that hold up over time",
                   "Consistent quality across every order",

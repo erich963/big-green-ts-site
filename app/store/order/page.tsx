@@ -25,7 +25,7 @@ function OrderForm() {
   const preselectedSize = sizeOptions.includes(requestedSize) ? requestedSize : "";
 
   return (
-    <div className="max-w-xl mx-auto">
+    <div className="max-w-xl">
       {/* Pre-filled summary */}
       {item && (
         <div className="bg-[#e8f5ee] border border-[#00693e]/20 rounded-lg p-5 mb-8">

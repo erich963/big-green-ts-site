@@ -353,7 +353,7 @@ export default function RichmondVAPage() {
               <h3 className="font-bold text-gray-900 mb-2">Screen Printing</h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
                 Custom screen-printed apparel for Richmond businesses, teams,
-                schools, and organizations - 1–6 color printing on t-shirts,
+                schools, and organizations - 1-6 color printing on t-shirts,
                 hoodies, and more.
               </p>
               <Link

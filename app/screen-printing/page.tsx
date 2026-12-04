@@ -57,7 +57,7 @@ export default function ScreenPrintingPage() {
                     "Tote bags",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
-                      <span className="text-[#00693e]">–</span> {item}
+                      <span className="text-[#00693e]">-</span> {item}
                     </li>
                   ))}
                 </ul>
@@ -76,7 +76,7 @@ export default function ScreenPrintingPage() {
                     "Event organizers",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
-                      <span className="text-[#00693e]">–</span> {item}
+                      <span className="text-[#00693e]">-</span> {item}
                     </li>
                   ))}
                 </ul>
