@@ -40,7 +40,7 @@ const eventPhotos = [
     src: "/event-basketball.jpg",
     alt: "Basketball tournament apparel table at Keene State College",
     caption: "Basketball Tournaments",
-    position: "center 65%",
+    position: "center 55%",
   },
   {
     src: "/event-soccer.jpg",
