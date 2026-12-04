@@ -69,6 +69,9 @@ export default function RichmondVAPage() {
       {/* ── INTRO ── */}
       <section className="section bg-white">
         <div className="container-content">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+            What We Bring to Your Event
+          </h2>
           <div className="max-w-3xl">
             <p className="text-gray-600 text-lg leading-relaxed mb-5">
               We bring a full event apparel setup directly to tournaments,
@@ -114,11 +117,8 @@ export default function RichmondVAPage() {
       {/* ── WHAT WE BRING ── */}
       <section className="section bg-gray-50 border-y border-gray-200">
         <div className="container-content">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8">
-            What We Bring to Your Event
-          </h2>
           <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-white border border-gray-200 rounded-lg p-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 text-center">
               <h3 className="text-lg font-bold text-gray-900 mb-2">
                 Custom Event Tees
               </h3>
@@ -128,7 +128,7 @@ export default function RichmondVAPage() {
                 Richmond event feel official.
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 text-center">
               <h3 className="text-lg font-bold text-gray-900 mb-2">
                 Sport &amp; Theme Apparel
               </h3>
@@ -138,7 +138,7 @@ export default function RichmondVAPage() {
                 fits the vibe of your event.
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 text-center">
               <h3 className="text-lg font-bold text-gray-900 mb-2">
                 Heat Press Station
               </h3>

@@ -91,6 +91,9 @@ export default function EventMerchPage() {
       {/* ── INTRO ── */}
       <section className="section bg-white">
         <div className="container-content">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+            What We Bring to Your Event
+          </h2>
           <div className="max-w-3xl">
             <p className="text-gray-600 text-lg leading-relaxed mb-5">
               We bring a full event apparel setup directly to your tournament,
@@ -134,11 +137,8 @@ export default function EventMerchPage() {
       {/* ── WHAT WE BRING ── */}
       <section className="section bg-gray-50 border-y border-gray-200">
         <div className="container-content">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8">
-            What We Bring to Your Event
-          </h2>
           <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-white border border-gray-200 rounded-lg p-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 text-center">
               <h3 className="text-lg font-bold text-gray-900 mb-2">Custom Event Tees</h3>
               <p className="text-gray-600 text-[0.9375rem] leading-relaxed">
                 Pre-printed with your event&apos;s design, branding, and date.
@@ -146,7 +146,7 @@ export default function EventMerchPage() {
                 your event feel official.
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 text-center">
               <h3 className="text-lg font-bold text-gray-900 mb-2">
                 Sport &amp; Theme Apparel
               </h3>
@@ -156,7 +156,7 @@ export default function EventMerchPage() {
                 themed apparel that fits the vibe of your event.
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 text-center">
               <h3 className="text-lg font-bold text-gray-900 mb-2">Heat Press Station</h3>
               <p className="text-gray-600 text-[0.9375rem] leading-relaxed">
                 We run a live heat press for on-site personalization - names,
