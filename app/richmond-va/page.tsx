@@ -114,35 +114,35 @@ export default function RichmondVAPage() {
       {/* ── WHAT WE BRING ── */}
       <section className="section bg-gray-50 border-y border-gray-200">
         <div className="container-content">
-          <h2 className="text-3xl font-bold text-gray-900 mb-10">
+          <h2 className="text-3xl font-bold text-gray-900 mb-8">
             What We Bring to Your Event
           </h2>
-          <div className="grid sm:grid-cols-3 gap-5 md:gap-8">
-            <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
-              <h3 className="font-bold text-gray-900 mb-3">
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-2">
                 Custom Event Tees
               </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-600 text-[0.9375rem] leading-relaxed">
                 Pre-printed with your event&apos;s design, branding, and date.
                 Sorted by size and ready to go. The shirts that make your
                 Richmond event feel official.
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
-              <h3 className="font-bold text-gray-900 mb-3">
+            <div className="bg-white border border-gray-200 rounded-lg p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-2">
                 Sport &amp; Theme Apparel
               </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-600 text-[0.9375rem] leading-relaxed">
                 Beyond the event shirt, we bring additional merchandise curated
                 for your crowd - sport-specific designs and themed apparel that
                 fits the vibe of your event.
               </p>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
-              <h3 className="font-bold text-gray-900 mb-3">
+            <div className="bg-white border border-gray-200 rounded-lg p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-2">
                 Heat Press Station
               </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-600 text-[0.9375rem] leading-relaxed">
                 Live heat press for on-site personalization - names, numbers,
                 and custom transfers applied while attendees wait. A standout
                 element at any Richmond event.
@@ -161,7 +161,7 @@ export default function RichmondVAPage() {
           <p className="text-green-100 text-center mb-12 max-w-lg mx-auto">
             We handle the logistics so you can focus on running your event.
           </p>
-          <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6">
             {[
               {
                 step: "1",
