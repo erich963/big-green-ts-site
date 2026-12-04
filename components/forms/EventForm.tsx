@@ -1,3 +1,4 @@
+import TrackedForm from "./TrackedForm";
 import { FORM_ENDPOINTS } from "@/lib/forms";
 import {
   ContactFields,
@@ -10,7 +11,7 @@ import {
 
 export default function EventForm() {
   return (
-    <form className="space-y-5" action={FORM_ENDPOINTS.event} method="POST">
+    <TrackedForm className="space-y-5" action={FORM_ENDPOINTS.event} formType="event">
       <FormMeta formName="Event Inquiry" subject="New Event Inquiry - Big Green T's" />
       <NameFields />
       <ContactFields />
@@ -45,6 +46,6 @@ export default function EventForm() {
         placeholder="Type of event, number of days, merch you have in mind..."
       />
       <SubmitButton label="Send Event Inquiry" />
-    </form>
+    </TrackedForm>
   );
 }

@@ -4,6 +4,7 @@ import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Suspense } from "react";
 import { FORM_ENDPOINTS } from "@/lib/forms";
+import TrackedForm from "@/components/forms/TrackedForm";
 
 const ALL_SIZES = ["YS", "YM", "YL", "S", "M", "L", "XL", "2XL", "3XL"];
 
@@ -42,9 +43,9 @@ function OrderForm() {
         </div>
       )}
 
-      <form
+      <TrackedForm
         action={FORM_ENDPOINTS.order}
-        method="POST"
+        formType="order"
         className="space-y-5"
       >
         {/* Hidden fields to pass item context */}
@@ -171,7 +172,7 @@ function OrderForm() {
             Privacy Policy
           </Link>
         </p>
-      </form>
+      </TrackedForm>
     </div>
   );
 }

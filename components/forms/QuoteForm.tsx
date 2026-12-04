@@ -1,3 +1,4 @@
+import TrackedForm from "./TrackedForm";
 import { FORM_ENDPOINTS } from "@/lib/forms";
 import {
   ContactFields,
@@ -11,7 +12,7 @@ import {
 
 export default function QuoteForm() {
   return (
-    <form className="space-y-5" action={FORM_ENDPOINTS.quote} method="POST">
+    <TrackedForm className="space-y-5" action={FORM_ENDPOINTS.quote} formType="quote">
       <FormMeta formName="Quote Request" subject="New Quote Request - Big Green T's" />
       <NameFields />
       <ContactFields />
@@ -50,6 +51,6 @@ export default function QuoteForm() {
         after submitting this form.
       </p>
       <SubmitButton label="Request a Quote" />
-    </form>
+    </TrackedForm>
   );
 }
