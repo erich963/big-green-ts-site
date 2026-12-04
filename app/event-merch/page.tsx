@@ -84,9 +84,6 @@ export default function EventMerchPage() {
               className="object-cover"
               style={{ objectPosition: photo.position }}
             />
-            <figcaption className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent px-4 pt-10 pb-3 text-white text-sm font-semibold tracking-wide">
-              {photo.caption}
-            </figcaption>
           </figure>
         ))}
       </div>
