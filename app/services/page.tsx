@@ -100,25 +100,26 @@ export default function ServicesPage() {
       </section>
 
       {/* ── EMBROIDERY ── */}
-      <section className="section bg-gray-50 border-y border-gray-200">
+      <section className="section bg-[#00693e]">
         <div className="container-content">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-3xl font-bold text-white mb-4">
                 Embroidery
               </h2>
-              <p className="text-gray-600 text-lg leading-relaxed mb-8">
+              <p className="text-green-100 text-lg leading-relaxed mb-8">
                 When you need a polished, professional finish - think uniforms,
                 corporate gear, or branded giveaways - embroidery is the right
                 choice. The stitching holds up wash after wash and looks sharp
                 on any garment.
               </p>
-              <Link href="/embroidery" className="btn-primary">
+              <Link href="/embroidery"
+                className="inline-block bg-white text-[#00693e] font-semibold px-6 py-3 rounded hover:bg-gray-100 transition-colors">
                 Learn More
               </Link>
             </div>
             <div>
-              <div className="bg-white border border-gray-200 rounded-lg p-5 md:p-6">
+              <div className="bg-white border border-white/20 rounded-lg p-5 md:p-6">
                 <div className="grid md:grid-cols-2 lg:grid-cols-1 gap-6 lg:[&>div+div]:border-t lg:[&>div+div]:border-gray-100 lg:[&>div+div]:pt-6">
                   <div>
                     <h3 className="text-lg font-bold text-gray-900 mb-3">
