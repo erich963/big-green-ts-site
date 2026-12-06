@@ -21,6 +21,12 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - The "What Event Organizers Say" section on the Richmond page had placeholder text ("Your review will appear here."), so it's hidden for now.
 - To turn it back on: add 2–3 real organizer quotes (name, event) to `app/richmond-va/page.tsx` and set `SHOW_REVIEWS = true`.
 
+### Test live form submission
+- Revisit: 2026-12-07 (1:00 PM ET reminder scheduled)
+- Submit one real test at https://www.biggreents.com/quote-request.
+- Confirm it lands on biggreents.com/thank-you (not Formspree's page) and the email reaches info@biggreents.com.
+- If it lands on Formspree's page, reCAPTCHA is probably on in Formspree; turn it off so background submits (and lead tracking) work.
+
 ## Resolved
 
 _None yet._
