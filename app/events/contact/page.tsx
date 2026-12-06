@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import EventForm from "@/components/forms/EventForm";
 
-export const metadata: Metadata = {
-  title: "Book an Event | Big Green T's",
-  description:
-    "Book on-site event apparel and live personalization from Big Green T's for your tournament, regatta, or community event.",
-};
+export const metadata: Metadata = pageMeta(
+  "Book an Event | Big Green T's",
+  "Book on-site event apparel and live personalization from Big Green T's for your tournament, regatta, or community event.",
+  "/events/contact",
+);
 
 export default function EventContactPage() {
   return (

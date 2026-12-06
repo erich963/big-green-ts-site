@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
+
+export const metadata: Metadata = pageMeta(
+  "Big Green T's | Custom Screen Printing & Embroidery Since 1987",
+  "Family-owned screen printing and embroidery in Lebanon, NH since 1987, serving the Upper Valley of NH and VT, plus event apparel in Richmond, VA.",
+  "",
+);
 
 const trustLogos = [
   { src: "/wweft-logo.png", alt: "Wayne's World Event Final Tour" },

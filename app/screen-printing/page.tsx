@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
+import { JsonLd, pageMeta, serviceJsonLd } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Screen Printing | Big Green T's",
-  description:
-    "Custom screen printing in Lebanon, NH. Up to 6 colors, teams, businesses, events, and more. Serving the Upper Valley since 1987.",
-};
+export const metadata: Metadata = pageMeta(
+  "Screen Printing | Big Green T's",
+  "Custom screen printing in Lebanon, NH. Up to 6 colors, teams, businesses, events, and more. Serving the Upper Valley since 1987.",
+  "/screen-printing",
+);
 
 export default function ScreenPrintingPage() {
   return (
     <>
+      <JsonLd data={serviceJsonLd("Custom Screen Printing", "Custom screen printing up to 6 colors on t-shirts, hoodies, jerseys, and more for teams, schools, businesses, and events.", "/screen-printing")} />
       {/* ── PAGE HEADER ── */}
       <section className="section bg-white border-b border-gray-100">
         <div className="container-content">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import ProductCard from "@/components/store/ProductCard";
 import { notFound } from "next/navigation";
@@ -11,10 +12,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { sport: string } }): Metadata {
   const sport = sports.find((s) => s.id === params.sport);
   if (!sport) return { title: "Not Found | Big Green T's" };
-  return {
-    title: `${sport.name} Apparel | Big Green T's Store`,
-    description: sport.description,
-  };
+  return pageMeta(`${sport.name} Apparel | Big Green T's Store`, sport.description, `/store/sports/${sport.id}`);
 }
 
 export default function SportStorePage({ params }: { params: { sport: string } }) {

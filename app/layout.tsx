@@ -5,11 +5,13 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/consent/CookieBanner";
 import { GTM_ID, consentDefaultScript } from "@/lib/analytics";
+import { JsonLd, SITE_URL, businessJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Big Green T's | Custom Screen Printing & Embroidery Since 1987",
   description:
-    "Family-owned custom screen printing and embroidery in Lebanon, NH since 1987. Serving the Upper Valley - New Hampshire and Vermont - and event apparel in Richmond, VA.",
+    "Family-owned screen printing and embroidery in Lebanon, NH since 1987, serving the Upper Valley of NH and VT, plus event apparel in Richmond, VA.",
 };
 
 export default function RootLayout({
@@ -20,6 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <JsonLd data={businessJsonLd} />
         {GTM_ID && (
           <>
             {/* Consent defaults must be set before GTM loads. */}

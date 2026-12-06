@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import QuoteForm from "@/components/forms/QuoteForm";
 
-export const metadata: Metadata = {
-  title: "Request a Quote | Big Green T's",
-  description:
-    "Request a quote for custom screen printing and embroidery from Big Green T's in Lebanon, NH.",
-};
+export const metadata: Metadata = pageMeta(
+  "Request a Quote | Big Green T's",
+  "Request a quote for custom screen printing and embroidery from Big Green T's in Lebanon, NH.",
+  "/quote-request",
+);
 
 export default function QuoteRequestPage() {
   return (

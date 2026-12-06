@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Services | Big Green T's",
-  description:
-    "Custom screen printing and embroidery in Lebanon, NH. Serving the Upper Valley - New Hampshire and Vermont - since 1987.",
-};
+export const metadata: Metadata = pageMeta(
+  "Services | Big Green T's",
+  "Custom screen printing and embroidery in Lebanon, NH. Serving the Upper Valley\u00a0- New Hampshire and Vermont\u00a0- since 1987.",
+  "/services",
+);
 
 export default function ServicesPage() {
   return (

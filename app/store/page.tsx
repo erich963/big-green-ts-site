@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { events, sports, isEventFeatured } from "@/data/store";
 
-export const metadata: Metadata = {
-  title: "Event Apparel Store | Big Green T's",
-  description:
-    "Shop event apparel and sport-specific gear from Big Green T's. Recent event shirts, hoodies, and more - order online and we'll handle the rest.",
-};
+export const metadata: Metadata = pageMeta(
+  "Event Apparel Store | Big Green T's",
+  "Shop event apparel and sport-specific gear from Big Green T's. Recent event shirts, hoodies, and more\u00a0- order online and we'll handle the rest.",
+  "/store",
+);
 
 export default function StorePage() {
   const featuredEvents = events.filter(isEventFeatured);

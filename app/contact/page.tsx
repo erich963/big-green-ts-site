@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import ContactForm from "@/components/forms/ContactForm";
 
-export const metadata: Metadata = {
-  title: "Contact | Big Green T's",
-  description:
-    "Get in touch with Big Green T's, custom screen printing and embroidery in Lebanon, NH since 1987.",
-};
+export const metadata: Metadata = pageMeta(
+  "Contact | Big Green T's",
+  "Get in touch with Big Green T's, custom screen printing and embroidery in Lebanon, NH since 1987.",
+  "/contact",
+);
 
 export default function ContactPage() {
   return (

@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
+import { JsonLd, pageMeta, serviceJsonLd } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Embroidery | Big Green T's",
-  description:
-    "Custom embroidery in Lebanon, NH. Polos, hats, jackets, and more for businesses, teams, and organizations. Serving the Upper Valley since 1987.",
-};
+export const metadata: Metadata = pageMeta(
+  "Embroidery | Big Green T's",
+  "Custom embroidery in Lebanon, NH. Polos, hats, jackets, and more for businesses, teams, and organizations. Serving the Upper Valley since 1987.",
+  "/embroidery",
+);
 
 export default function EmbroideryPage() {
   return (
     <>
+      <JsonLd data={serviceJsonLd("Custom Embroidery", "Custom embroidery on polos, hats, jackets, and bags for businesses, teams, and organizations.", "/embroidery")} />
       {/* ── PAGE HEADER ── */}
       <section className="section bg-white border-b border-gray-100">
         <div className="container-content">

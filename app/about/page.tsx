@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 
-export const metadata: Metadata = {
-  title: "About | Big Green T's",
-  description:
-    "Family-owned custom screen printing and embroidery in Lebanon, NH since 1987. Serving the Upper Valley - New Hampshire and Vermont - for nearly 40 years.",
-};
+export const metadata: Metadata = pageMeta(
+  "About | Big Green T's",
+  "Family-owned custom screen printing and embroidery in Lebanon, NH since 1987. Serving the Upper Valley\u00a0- New Hampshire and Vermont\u00a0- for nearly 40 years.",
+  "/about",
+);
 
 export default function AboutPage() {
   return (

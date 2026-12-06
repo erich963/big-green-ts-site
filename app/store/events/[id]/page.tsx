@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import ProductCard from "@/components/store/ProductCard";
 import { notFound } from "next/navigation";
@@ -11,10 +12,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { id: string } }): Metadata {
   const event = events.find((e) => e.id === params.id);
   if (!event) return { title: "Event Not Found | Big Green T's" };
-  return {
-    title: `${event.name} | Big Green T's Store`,
-    description: event.description,
-  };
+  return pageMeta(`${event.name} | Big Green T's Store`, event.description, `/store/events/${event.id}`);
 }
 
 export default function EventStorePage({ params }: { params: { id: string } }) {

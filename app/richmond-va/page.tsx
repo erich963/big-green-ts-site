@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
+import { JsonLd, pageMeta, serviceJsonLd } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 
-export const metadata: Metadata = {
-  title:
-    "On-Site Event Apparel & Live Personalization | Richmond, VA | Big Green T's",
-  description:
-    "Richmond-based event apparel vendor. We bring pre-printed shirts and a live heat press to tournaments, races, gymnastics meets, and community events in and around Richmond, VA. On-site personalization - names and numbers added on the spot.",
-};
+export const metadata: Metadata = pageMeta(
+  "Richmond, VA Event Apparel & Personalization | Big Green T's",
+  "Pre-printed event apparel and a live heat press for tournaments, races, gymnastics meets, and community events in and around Richmond, VA.",
+  "/richmond-va",
+);
 
 const richmondEvents = [
   "Sports Tournaments & Jamborees",
@@ -26,6 +26,7 @@ const SHOW_REVIEWS = false;
 export default function RichmondVAPage() {
   return (
     <>
+      <JsonLd data={serviceJsonLd("On-Site Event Apparel in Richmond, VA", "Pre-printed event apparel and live on-site personalization for tournaments, races, meets, and community events in Richmond, VA.", "/richmond-va", "Richmond, Virginia")} />
       {/* ── HERO ── */}
       <section className="section bg-white border-b border-gray-100">
         <div className="container-content">

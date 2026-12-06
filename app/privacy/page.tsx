@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import CookieSettingsLink from "@/components/consent/CookieSettingsLink";
 import { GTM_ID } from "@/lib/analytics";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Big Green T's",
-  description:
-    "How Big Green T's collects and uses information through biggreents.com.",
-};
+export const metadata: Metadata = pageMeta(
+  "Privacy Policy | Big Green T's",
+  "How Big Green T's collects and uses information through biggreents.com.",
+  "/privacy",
+);
 
 const LAST_UPDATED = "December 3, 2026";
 

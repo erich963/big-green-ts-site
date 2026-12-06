@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { JsonLd, pageMeta, serviceJsonLd } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 
-export const metadata: Metadata = {
-  title: "On-Site Event Apparel & Live Customization | Big Green T's",
-  description:
-    "We show up to your tournament, race, or community event with pre-printed apparel and customize it live - names, numbers, and more. Serving the Upper Valley and beyond since 1987.",
-};
+export const metadata: Metadata = pageMeta(
+  "On-Site Event Apparel & Live Customization | Big Green T's",
+  "Pre-printed event apparel plus live, on-site personalization - names, numbers, and more - for tournaments, races, and community events.",
+  "/event-merch",
+);
 
 const eventLogos = [
   { src: "/event-logos/head-of-the-charles.png", alt: "Head of the Charles Regatta", dark: false },
@@ -53,6 +54,7 @@ const eventPhotos = [
 export default function EventMerchPage() {
   return (
     <>
+      <JsonLd data={serviceJsonLd("On-Site Event Apparel & Live Personalization", "Pre-printed event apparel and a live heat press at your event for on-the-spot names, numbers, and custom transfers.", "/event-merch")} />
       {/* ── HERO ── */}
       <section className="section bg-white border-b border-gray-100">
         <div className="container-content">
