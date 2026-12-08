@@ -27,6 +27,16 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - Confirm it lands on biggreents.com/thank-you (not Formspree's page) and the email reaches info@biggreents.com.
 - If it lands on Formspree's page, reCAPTCHA is probably on in Formspree; turn it off so background submits (and lead tracking) work.
 
+### Request indexing for remaining pages (Search Console)
+- Added: 2026-12-08 · Revisit: 2026-12-10 (1:00 PM ET reminder scheduled); roll to the next day if missed
+- Homepage done 2026-12-08 (daily quota hit). In Search Console (SmrtStack login), inspect each URL and click Request indexing / Request again:
+  - https://www.biggreents.com/services
+  - https://www.biggreents.com/screen-printing
+  - https://www.biggreents.com/embroidery
+  - https://www.biggreents.com/event-merch
+  - https://www.biggreents.com/richmond-va
+  - optional: /about, /store
+
 ## Resolved
 
 _None yet._
