@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/consent/CookieBanner";
+import AttributionCapture from "@/components/AttributionCapture";
 import { GTM_ID, consentDefaultScript } from "@/lib/analytics";
 import { JsonLd, SITE_URL, businessJsonLd } from "@/lib/seo";
 
@@ -23,6 +24,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <JsonLd data={businessJsonLd} />
+        <AttributionCapture />
         {GTM_ID && (
           <>
             {/* Consent defaults must be set before GTM loads. */}
