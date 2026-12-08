@@ -13,6 +13,23 @@ type Props = {
   children: ReactNode;
 };
 
+/**
+ * The notification email subject with the visitor's name in front (e.g.
+ * "Jane Smith - New Quote Request - Big Green T's"), since Formspree emails
+ * all arrive from "Formspree". Null when the form has no subject field.
+ */
+function subjectWithName(form: HTMLFormElement): string | null {
+  const data = new FormData(form);
+  const text = (name: string) => {
+    const v = data.get(name);
+    return typeof v === "string" ? v.trim() : "";
+  };
+  const base = text("_subject");
+  if (!base) return null;
+  const name = [text("First Name"), text("Last Name")].filter(Boolean).join(" ").slice(0, 80);
+  return name ? `${name} - ${base}` : base;
+}
+
 // Submits to Formspree in the background so the visitor stays on the site,
 // then sends them to /thank-you. Pushes a `generate_lead` event to the
 // dataLayer so GTM can fire GA4 and Google Ads conversions. Falls back to a
@@ -27,10 +44,13 @@ export default function TrackedForm({ action, formType, className, children }: P
     if (sending) return;
     const form = e.currentTarget;
     setSending(true);
+    const subject = subjectWithName(form);
     try {
+      const data = new FormData(form);
+      if (subject) data.set("_subject", subject);
       const res = await fetch(action, {
         method: "POST",
-        body: new FormData(form),
+        body: data,
         headers: { Accept: "application/json" },
       });
       if (!res.ok) throw new Error(String(res.status));
@@ -42,6 +62,8 @@ export default function TrackedForm({ action, formType, className, children }: P
     } catch {
       // Background post failed; the normal post below should still go through.
       sendLeadToCrm(form, formType);
+      const subjectField = form.elements.namedItem("_subject") as HTMLInputElement | null;
+      if (subject && subjectField) subjectField.value = subject;
       form.submit();
     }
   }
