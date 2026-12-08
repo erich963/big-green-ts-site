@@ -42,7 +42,7 @@ export default function Home() {
               Lebanon, NH &nbsp;·&nbsp; Richmond, VA
             </p>
             {/* Mobile: two centered lines, sized to the screen width so each fits. */}
-            <h1 className="-mx-2 md:mx-0 text-[clamp(1.375rem,calc((100vw-2rem)/11.9),2rem)] md:text-5xl font-bold text-gray-900 leading-tight mb-6">
+            <h1 className="-mx-3 md:mx-0 tracking-tighter md:tracking-tight text-[clamp(1.5rem,calc((100vw-1.5rem)/11.4),2.25rem)] md:text-5xl font-bold text-gray-900 leading-tight mb-6">
               <span className="block whitespace-nowrap md:inline md:whitespace-normal">Custom Screen Printing</span>{" "}
               <span className="block whitespace-nowrap md:inline md:whitespace-normal">&amp; Embroidery Since 1987</span>
             </h1>
