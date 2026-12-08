@@ -4,7 +4,8 @@
 // later visit.
 
 /** SmrtStack CRM ingest URL. Must be a full https:// URL; "" turns sending off. */
-export const CRM_ENDPOINT = "";
+export const CRM_ENDPOINT =
+  "https://crm.smrtstack.io/api/ingest/ec3e8727267ecbcb1790a52c050f98af";
 
 const ATTRIBUTION_KEY = "bgt-attribution";
 const ATTRIBUTION_DAYS = 90;
