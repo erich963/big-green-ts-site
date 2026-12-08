@@ -35,9 +35,10 @@ function inNoBannerRegion(): boolean {
   return !!m && NO_BANNER_REGIONS.includes(m[1]);
 }
 
-function savePrefs(prefs: ConsentPrefs) {
+function savePrefs(prefs: ConsentPrefs, source?: "gpc") {
   try {
-    localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(prefs));
+    // "source" marks a choice the browser made (GPC) rather than the visitor.
+    localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(source ? { ...prefs, source } : prefs));
   } catch {
     // Storage blocked: the choice still applies for this page view.
   }
@@ -107,7 +108,7 @@ export default function CookieBanner() {
       // Honor the browser's Global Privacy Control signal as an opt-out.
       const gpc = (navigator as Navigator & { globalPrivacyControl?: boolean })
         .globalPrivacyControl;
-      if (gpc) savePrefs(ALL_OFF);
+      if (gpc) savePrefs(ALL_OFF, "gpc");
       else if (!inNoBannerRegion()) setView("banner");
     }
     const openPrefs = () => {

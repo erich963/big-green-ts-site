@@ -7,6 +7,8 @@
 // CRM from the server (app/api/lead/route.ts). Same-site requests aren't
 // blocked by ad blockers, tracking protection or private browsing.
 
+import { CONSENT_STORAGE_KEY, NO_BANNER_REGIONS, REGION_COOKIE } from "./analytics";
+
 /** Same-site route that relays leads to the CRM. */
 const LEAD_ROUTE = "/api/lead";
 
@@ -60,6 +62,42 @@ function storedAttribution(): Attribution {
   } catch {
     return {};
   }
+}
+
+/** Version label for consent recorded through the cookie banner. */
+const BANNER_SOURCE = "cookie-banner-v1";
+
+/**
+ * The visitor's cookie consent at submit time, as CRM fields. Empty when they
+ * never made a choice (and aren't covered by a no-banner region default).
+ * The banner has no separate marketing bucket, so marketing mirrors ads.
+ */
+function consentFields(): Record<string, string | boolean> {
+  try {
+    const saved = JSON.parse(localStorage.getItem(CONSENT_STORAGE_KEY) || "null");
+    if (saved && typeof saved.analytics === "boolean" && typeof saved.ads === "boolean") {
+      return {
+        consent_analytics: saved.analytics,
+        consent_ads: saved.ads,
+        consent_marketing: saved.ads,
+        // "gpc": opted out automatically by the browser's Global Privacy Control.
+        consent_source: saved.source === "gpc" ? "gpc" : BANNER_SOURCE,
+      };
+    }
+    const gpc = (navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl;
+    const m = document.cookie.match(new RegExp(`(?:^|; )${REGION_COOKIE}=([^;]*)`));
+    if (!gpc && m && NO_BANNER_REGIONS.includes(m[1])) {
+      return {
+        consent_analytics: true,
+        consent_ads: true,
+        consent_marketing: true,
+        consent_source: "nh-default",
+      };
+    }
+  } catch {
+    // Storage blocked: send no consent fields.
+  }
+  return {};
 }
 
 /** CRM "form" label for each site form. */
@@ -118,11 +156,12 @@ export function sendLeadToCrm(form: HTMLFormElement, formType: string) {
       ...storedAttribution(),
     };
     for (const key of Object.keys(payload)) if (!payload[key]) delete payload[key];
+    const lead = { ...payload, ...consentFields() };
 
     fetch(LEAD_ROUTE, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
+      body: JSON.stringify(lead),
       keepalive: true,
     }).catch(() => {});
   } catch {
