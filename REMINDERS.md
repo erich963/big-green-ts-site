@@ -21,12 +21,6 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - The "What Event Organizers Say" section on the Richmond page had placeholder text ("Your review will appear here."), so it's hidden for now.
 - To turn it back on: add 2–3 real organizer quotes (name, event) to `app/richmond-va/page.tsx` and set `SHOW_REVIEWS = true`.
 
-### Test live form submission
-- Revisit: 2026-12-07 (1:00 PM ET reminder scheduled)
-- Submit one real test at https://www.biggreents.com/quote-request.
-- Confirm it lands on biggreents.com/thank-you (not Formspree's page) and the email reaches info@biggreents.com.
-- If it lands on Formspree's page, reCAPTCHA is probably on in Formspree; turn it off so background submits (and lead tracking) work.
-
 ### Request indexing for remaining pages (Search Console)
 - Added: 2026-12-08 · Revisit: 2026-12-10 (1:00 PM ET reminder scheduled); roll to the next day if missed
 - Homepage done 2026-12-08 (daily quota hit). In Search Console (SmrtStack login), inspect each URL and click Request indexing / Request again:
@@ -43,5 +37,12 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - If it never appears: confirm the GTM container is published, then submit a test quote with cookies accepted.
 
 ## Resolved
+
+### Test live form submission
+- Revisit: 2026-12-07 (1:00 PM ET reminder scheduled)
+- Submit one real test at https://www.biggreents.com/quote-request.
+- Confirm it lands on biggreents.com/thank-you (not Formspree's page) and the email reaches info@biggreents.com.
+- If it lands on Formspree's page, reCAPTCHA is probably on in Formspree; turn it off so background submits (and lead tracking) work.
+- Resolved 2026-12-08: test quote landed on /thank-you, generate_lead reached GA4 (DebugView), email arrived at info@biggreents.com.
 
 _None yet._
