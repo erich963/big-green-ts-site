@@ -7,7 +7,12 @@
 // CRM from the server (app/api/lead/route.ts). Same-site requests aren't
 // blocked by ad blockers, tracking protection or private browsing.
 
-import { CONSENT_STORAGE_KEY, NO_BANNER_REGIONS, REGION_COOKIE } from "./analytics";
+import {
+  CONSENT_STORAGE_KEY,
+  CONSENT_WINDOW_KEY,
+  NO_BANNER_REGIONS,
+  REGION_COOKIE,
+} from "./analytics";
 
 /** Same-site route that relays leads to the CRM. */
 const LEAD_ROUTE = "/api/lead";
@@ -72,9 +77,20 @@ const BANNER_SOURCE = "cookie-banner-v1";
  * never made a choice (and aren't covered by a no-banner region default).
  * The banner has no separate marketing bucket, so marketing mirrors ads.
  */
+function savedConsent() {
+  // A choice made on this page wins; otherwise the stored one.
+  const live = (window as unknown as Record<string, unknown>)[CONSENT_WINDOW_KEY];
+  if (live) return live as { analytics?: unknown; ads?: unknown; source?: unknown };
+  try {
+    return JSON.parse(localStorage.getItem(CONSENT_STORAGE_KEY) || "null");
+  } catch {
+    return null;
+  }
+}
+
 function consentFields(): Record<string, string | boolean> {
   try {
-    const saved = JSON.parse(localStorage.getItem(CONSENT_STORAGE_KEY) || "null");
+    const saved = savedConsent();
     if (saved && typeof saved.analytics === "boolean" && typeof saved.ads === "boolean") {
       return {
         consent_analytics: saved.analytics,
@@ -95,7 +111,7 @@ function consentFields(): Record<string, string | boolean> {
       };
     }
   } catch {
-    // Storage blocked: send no consent fields.
+    // Unreadable state: send no consent fields.
   }
   return {};
 }

@@ -17,6 +17,17 @@ export async function POST(request: Request) {
     if (!lead || typeof lead !== "object" || Array.isArray(lead)) {
       return new NextResponse(null, { status: 204 });
     }
+    // Log consent only (no contact details) so delivery can be checked in Vercel logs.
+    console.log(
+      "lead relay",
+      JSON.stringify({
+        form: lead.form,
+        consent_analytics: lead.consent_analytics,
+        consent_ads: lead.consent_ads,
+        consent_marketing: lead.consent_marketing,
+        consent_source: lead.consent_source,
+      }),
+    );
     const res = await fetch(CRM_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -24,6 +35,7 @@ export async function POST(request: Request) {
       signal: AbortSignal.timeout(8000),
     });
     if (!res.ok) console.error("CRM ingest failed", res.status);
+    else console.log("lead relay: CRM accepted", res.status);
   } catch (err) {
     console.error("CRM ingest error", err);
   }

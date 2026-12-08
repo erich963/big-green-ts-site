@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import {
   CONSENT_OPEN_EVENT,
   CONSENT_STORAGE_KEY,
+  CONSENT_WINDOW_KEY,
   NO_BANNER_REGIONS,
   REGION_COOKIE,
   consentSignals,
@@ -36,9 +37,11 @@ function inNoBannerRegion(): boolean {
 }
 
 function savePrefs(prefs: ConsentPrefs, source?: "gpc") {
+  // "source" marks a choice the browser made (GPC) rather than the visitor.
+  const record = source ? { ...prefs, source } : prefs;
+  (window as unknown as Record<string, unknown>)[CONSENT_WINDOW_KEY] = record;
   try {
-    // "source" marks a choice the browser made (GPC) rather than the visitor.
-    localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(source ? { ...prefs, source } : prefs));
+    localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(record));
   } catch {
     // Storage blocked: the choice still applies for this page view.
   }

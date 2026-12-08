@@ -18,6 +18,12 @@ export const NO_BANNER_REGIONS = ["US-NH"];
 /** A visitor's saved cookie preferences. */
 export type ConsentPrefs = { analytics: boolean; ads: boolean };
 
+/**
+ * Window property holding the choice made on this page, so it's still known
+ * at form submit when the browser blocks localStorage.
+ */
+export const CONSENT_WINDOW_KEY = "__bgtConsent";
+
 const state = (on: boolean) => (on ? "granted" : "denied");
 
 /** Google Consent Mode v2 signals for a set of preferences. */
