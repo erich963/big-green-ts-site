@@ -2,10 +2,13 @@
 // the Formspree email. Also keeps the visitor's ad attribution (UTM tags and
 // click IDs) for 90 days so a lead is credited even if they convert on a
 // later visit.
+//
+// The browser posts to this site's own /api/lead route, which forwards to the
+// CRM from the server (app/api/lead/route.ts). Same-site requests aren't
+// blocked by ad blockers, tracking protection or private browsing.
 
-/** SmrtStack CRM ingest URL. Must be a full https:// URL; "" turns sending off. */
-export const CRM_ENDPOINT =
-  "https://crm.smrtstack.io/api/ingest/ec3e8727267ecbcb1790a52c050f98af";
+/** Same-site route that relays leads to the CRM. */
+const LEAD_ROUTE = "/api/lead";
 
 const ATTRIBUTION_KEY = "bgt-attribution";
 const ATTRIBUTION_DAYS = 90;
@@ -86,7 +89,6 @@ const DETAIL_FIELDS = [
 
 /** Posts the submitted form to the CRM. Never throws and never delays the visitor. */
 export function sendLeadToCrm(form: HTMLFormElement, formType: string) {
-  if (!CRM_ENDPOINT) return;
   try {
     const data = new FormData(form);
     const get = (name: string) => {
@@ -117,7 +119,7 @@ export function sendLeadToCrm(form: HTMLFormElement, formType: string) {
     };
     for (const key of Object.keys(payload)) if (!payload[key]) delete payload[key];
 
-    fetch(CRM_ENDPOINT, {
+    fetch(LEAD_ROUTE, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
