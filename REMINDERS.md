@@ -36,14 +36,15 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - GA4 had no events yet on 2026-12-08 (new property). Once `generate_lead` appears: Admin > Data display > Events > Recent events, then click the star (no default value, once per event).
 - If it never appears: confirm the GTM container is published, then submit a test quote with cookies accepted.
 
+## Resolved
+
 ### Favicon check (Safari "B" placeholder)
 - Added: 2026-12-08 · Revisit: 2026-12-10 (bundled into the 1:00 PM ET reminder)
 - Safari (desktop Private window and phone) showed a grey "B" instead of the logo. A white-square version (commit 0eb0d9c) was tried, then the transparent full logo was restored (commit bf44a62) on request.
 - Check: new Safari Private window (open a second tab so the tab bar shows) and phone.
 - If still "B": green square with the white logo/text, a tighter crop, or restore the white-square version.
 - Google search results update the icon separately (days to weeks).
-
-## Resolved
+- Resolved 2026-12-08: icon showing in Safari; white-square version restored and live (commit c7c21df).
 
 ### Test live form submission
 - Revisit: 2026-12-07 (1:00 PM ET reminder scheduled)
