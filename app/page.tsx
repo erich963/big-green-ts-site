@@ -41,8 +41,10 @@ export default function Home() {
             <p className="text-[#00693e] font-semibold text-sm uppercase tracking-widest mb-4 md:ml-0.5">
               Lebanon, NH &nbsp;·&nbsp; Richmond, VA
             </p>
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-6">
-              Custom Screen Printing &amp; Embroidery Since 1987
+            {/* Mobile: two centered lines, sized to the screen width so each fits. */}
+            <h1 className="text-[clamp(1.375rem,calc((100vw-3rem)/12.2),1.875rem)] md:text-5xl font-bold text-gray-900 leading-tight mb-6">
+              <span className="block whitespace-nowrap md:inline md:whitespace-normal">Custom Screen Printing</span>{" "}
+              <span className="block whitespace-nowrap md:inline md:whitespace-normal">&amp; Embroidery Since 1987</span>
             </h1>
             <p className="text-lg text-gray-600 leading-relaxed mb-8">
               Proudly serving local businesses, community organizations, rec
