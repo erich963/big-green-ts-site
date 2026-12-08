@@ -45,4 +45,3 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - If it lands on Formspree's page, reCAPTCHA is probably on in Formspree; turn it off so background submits (and lead tracking) work.
 - Resolved 2026-12-08: test quote landed on /thank-you, generate_lead reached GA4 (DebugView), email arrived at info@biggreents.com.
 
-_None yet._
