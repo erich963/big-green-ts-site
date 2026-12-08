@@ -37,6 +37,11 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
   - https://www.biggreents.com/richmond-va
   - optional: /about, /store
 
+### Mark generate_lead as a GA4 key event
+- Added: 2026-12-08 · Revisit: 2026-12-10 (bundled into the 1:00 PM ET indexing reminder)
+- GA4 had no events yet on 2026-12-08 (new property). Once `generate_lead` appears: Admin > Data display > Events > Recent events, then click the star (no default value, once per event).
+- If it never appears: confirm the GTM container is published, then submit a test quote with cookies accepted.
+
 ## Resolved
 
 _None yet._
