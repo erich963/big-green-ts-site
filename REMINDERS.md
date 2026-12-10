@@ -21,6 +21,14 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - The "What Event Organizers Say" section on the Richmond page had placeholder text ("Your review will appear here."), so it's hidden for now.
 - To turn it back on: add 2–3 real organizer quotes (name, event) to `app/richmond-va/page.tsx` and set `SHOW_REVIEWS = true`.
 
+## Resolved
+
+### Mark generate_lead as a GA4 key event
+- Added: 2026-12-08 · Revisit: 2026-12-10 (bundled into the 1:00 PM ET indexing reminder); rolls to 2026-12-11 if not confirmed
+- GA4 had no events yet on 2026-12-08 (new property). Once `generate_lead` appears: Admin > Data display > Events > Recent events, then click the star (no default value, once per event).
+- If it never appears: confirm the GTM container is published, then submit a test quote with cookies accepted.
+- Resolved 2026-12-10: generate_lead starred as a key event in GA4.
+
 ### Request indexing for remaining pages (Search Console)
 - Added: 2026-12-08 · Revisit: 2026-12-10 (1:00 PM ET); rollover reminder set for 2026-12-11 1:00 PM ET if not confirmed done
 - Homepage done 2026-12-08 (daily quota hit). In Search Console (SmrtStack login), inspect each URL and click Request indexing / Request again:
@@ -30,13 +38,7 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
   - https://www.biggreents.com/event-merch
   - https://www.biggreents.com/richmond-va
   - optional: /about, /store
-
-### Mark generate_lead as a GA4 key event
-- Added: 2026-12-08 · Revisit: 2026-12-10 (bundled into the 1:00 PM ET indexing reminder); rolls to 2026-12-11 if not confirmed
-- GA4 had no events yet on 2026-12-08 (new property). Once `generate_lead` appears: Admin > Data display > Events > Recent events, then click the star (no default value, once per event).
-- If it never appears: confirm the GTM container is published, then submit a test quote with cookies accepted.
-
-## Resolved
+- Resolved 2026-12-10: indexing requested for all remaining pages.
 
 ### Favicon check (Safari "B" placeholder)
 - Added: 2026-12-08 · Revisit: 2026-12-10 (bundled into the 1:00 PM ET reminder)
