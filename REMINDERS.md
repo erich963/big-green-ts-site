@@ -22,7 +22,7 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 - To turn it back on: add 2–3 real organizer quotes (name, event) to `app/richmond-va/page.tsx` and set `SHOW_REVIEWS = true`.
 
 ### Request indexing for remaining pages (Search Console)
-- Added: 2026-12-08 · Revisit: 2026-12-10 (1:00 PM ET reminder scheduled); roll to the next day if missed
+- Added: 2026-12-08 · Revisit: 2026-12-10 (1:00 PM ET); rollover reminder set for 2026-12-11 1:00 PM ET if not confirmed done
 - Homepage done 2026-12-08 (daily quota hit). In Search Console (SmrtStack login), inspect each URL and click Request indexing / Request again:
   - https://www.biggreents.com/services
   - https://www.biggreents.com/screen-printing
@@ -32,7 +32,7 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
   - optional: /about, /store
 
 ### Mark generate_lead as a GA4 key event
-- Added: 2026-12-08 · Revisit: 2026-12-10 (bundled into the 1:00 PM ET indexing reminder)
+- Added: 2026-12-08 · Revisit: 2026-12-10 (bundled into the 1:00 PM ET indexing reminder); rolls to 2026-12-11 if not confirmed
 - GA4 had no events yet on 2026-12-08 (new property). Once `generate_lead` appears: Admin > Data display > Events > Recent events, then click the star (no default value, once per event).
 - If it never appears: confirm the GTM container is published, then submit a test quote with cookies accepted.
 
