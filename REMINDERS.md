@@ -4,6 +4,17 @@ Open items to revisit. Mark an item done by moving it to "Resolved" with the dat
 
 ## Open
 
+### Online store go-live (Stripe checkout)
+- Added: 2026-12-11 · Revisit: when Brian's Stripe account is ready
+- Built and on the branch; stays off (old "Order This Item" form) until `STRIPE_SECRET_KEY` is set in Vercel.
+- Brian: Stripe account in the business's name (bank, EIN, statement descriptor "BIG GREEN TS", customer receipt emails on).
+- Vercel env vars: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`. Stripe webhook: `https://www.biggreents.com/api/stripe/webhook`, events `checkout.session.completed` and `checkout.session.async_payment_succeeded`.
+- Test with test keys and card 4242 4242 4242 4242, then switch to live keys.
+- GTM: GA4 event tags for `add_to_cart`, `begin_checkout`, `purchase`.
+- Ask his accountant about Virginia sales tax.
+- Supplies: shipping scale (~$25), poly mailers, free Pirate Ship account.
+- After ~50 orders: check shipping collected vs postage paid ($9.95 / $15.95 flat); raise $1 if under 97%.
+
 ### Privacy wording follow-ups
 - Added: 2026-12-03 · Revisit: 2026-12-17
 - **Form privacy note** (`components/forms/fields.tsx`, `PrivacyNote`): says "We only use your information to respond to your request." The privacy policy also lists improving services and measuring ads. Option: "We use your information to respond to your request. See our Privacy Policy."

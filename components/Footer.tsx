@@ -4,7 +4,7 @@ import { GTM_ID } from "@/lib/analytics";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-300 py-12">
+    <footer className="print:hidden bg-gray-900 text-gray-300 py-12">
       <div className="container-content">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Brand */}

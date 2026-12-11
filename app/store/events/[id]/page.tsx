@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import ProductCard from "@/components/store/ProductCard";
+import OrderNote from "@/components/store/OrderNote";
+import { checkoutEnabled } from "@/lib/stripe";
 import { notFound } from "next/navigation";
 import { events, isEventFeatured, daysRemaining } from "@/data/store";
 
@@ -73,22 +75,14 @@ export default function EventStorePage({ params }: { params: { id: string } }) {
                 product={product}
                 emoji={"👕"}
                 source={{ type: "event", name: event.name }}
+                checkoutEnabled={checkoutEnabled()}
               />
             ))}
           </div>
         </div>
       </section>
 
-      {/* ── ORDER NOTE ── */}
-      <div className="border-t border-gray-200 bg-gray-50 py-6">
-        <div className="container-content">
-          <p className="text-sm text-gray-500 text-center max-w-lg mx-auto">
-            Orders are processed over the phone. After submitting your request,
-            Brian will reach out to confirm availability and process payment via
-            Square.
-          </p>
-        </div>
-      </div>
+      <OrderNote checkoutEnabled={checkoutEnabled()} />
     </>
   );
 }

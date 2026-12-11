@@ -134,7 +134,7 @@ export default function CookieBanner() {
       <div
         role="region"
         aria-label="Cookie notice"
-        className="fixed inset-x-0 bottom-0 z-50 border-t border-gray-200 bg-white shadow-[0_-4px_16px_rgba(0,0,0,0.08)]"
+        className="print:hidden fixed inset-x-0 bottom-0 z-50 border-t border-gray-200 bg-white shadow-[0_-4px_16px_rgba(0,0,0,0.08)]"
       >
         <div className="container-content py-4 flex flex-col md:flex-row md:items-center gap-4">
           <p className="text-sm text-gray-700 leading-relaxed flex-1">
@@ -176,7 +176,7 @@ export default function CookieBanner() {
   }
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-end sm:items-center justify-center bg-black/40 p-4">
+    <div className="print:hidden fixed inset-0 z-[60] flex items-end sm:items-center justify-center bg-black/40 p-4">
       <div
         role="dialog"
         aria-modal="true"

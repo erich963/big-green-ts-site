@@ -3,6 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { events, sports, isEventFeatured } from "@/data/store";
+import { checkoutEnabled } from "@/lib/stripe";
 
 export const metadata: Metadata = pageMeta(
   "Event Apparel Store | Big Green T's",
@@ -49,18 +50,23 @@ export default function StorePage() {
       <div className="bg-gray-50 border-y border-gray-200 py-4">
         <div className="container-content">
           <div className="flex flex-col items-center sm:flex-row sm:justify-center gap-4 sm:gap-10 text-sm text-gray-600">
-            <span>
-              <span className="text-[#00693e] font-bold mr-2">1.</span>Browse
-              and select your item + size
-            </span>
-            <span>
-              <span className="text-[#00693e] font-bold mr-2">2.</span>Submit
-              your order request
-            </span>
-            <span>
-              <span className="text-[#00693e] font-bold mr-2">3.</span>We
-              confirm and process payment over the phone
-            </span>
+            {(checkoutEnabled()
+              ? [
+                  "Pick your items + sizes",
+                  "Check out securely online",
+                  "We ship it, or pick up free in Lebanon",
+                ]
+              : [
+                  "Browse and select your item + size",
+                  "Submit your order request",
+                  "We confirm and process payment over the phone",
+                ]
+            ).map((step, i) => (
+              <span key={step}>
+                <span className="text-[#00693e] font-bold mr-2">{i + 1}.</span>
+                {step}
+              </span>
+            ))}
           </div>
         </div>
       </div>

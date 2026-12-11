@@ -184,3 +184,19 @@ export function sendLeadToCrm(form: HTMLFormElement, formType: string) {
     // A CRM problem must never affect the visitor.
   }
 }
+
+/**
+ * Attribution and consent for a store checkout, carried through Stripe so the
+ * paid order reaches the CRM with the same fields as a lead.
+ */
+export function checkoutTracking(): Record<string, string | boolean> {
+  try {
+    return {
+      ...storedAttribution(),
+      ...consentFields(),
+      referrer: document.referrer.slice(0, 450),
+    };
+  } catch {
+    return {};
+  }
+}

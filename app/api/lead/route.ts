@@ -1,8 +1,5 @@
 import { NextResponse } from "next/server";
-
-/** SmrtStack CRM ingest URL. "" turns CRM sending off. */
-const CRM_ENDPOINT =
-  "https://crm.smrtstack.io/api/ingest/ec3e8727267ecbcb1790a52c050f98af";
+import { CRM_ENDPOINT } from "@/lib/crmEndpoint";
 
 const MAX_BODY_BYTES = 20_000;
 
